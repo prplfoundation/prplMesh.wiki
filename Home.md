@@ -1,2 +1,2 @@
 Welcome to the prplMesh wiki!
-[[images/prplMesh-arc.png]]
+[[images/prplMesh-arch.png]]
