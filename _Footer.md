@@ -1,1 +1,1 @@
-![](https://www.comparethecloud.net/wp-content/uploads/2016/02/prpl.png)
+![](https://www.mips.com/wp-content/uploads/2017/10/prpl-foundation.jpg)
