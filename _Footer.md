@@ -1,0 +1,1 @@
+At this point, you should be good to go! if you find a way to easily switch proxy settings, please let me know in the comments or edit this page. My current way is simply having 2 VMs - one for outside the office and one for the inside of it with proxy... Surely there's a better way :)
