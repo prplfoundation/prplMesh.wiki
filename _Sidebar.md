@@ -5,7 +5,6 @@
 [[Getting started on Windows 10 (Hyper V)]]
 
 ## Documentation
-
-[prplMesh architecture](https://github.com/prplfoundation/prplMesh/blob/master/documentation/BeeRocks_v1_4_Architecture.pdf)
+[[prplMesh Architecture]]
 
 [Slides & Design documents](https://github.com/prplfoundation/prplMesh/tree/master/documentation)
