@@ -1,1 +1,0 @@
-Getting started with prplMesh development on Ubuntu18.04 over Windows hyper_v
