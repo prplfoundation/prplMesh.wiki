@@ -4,13 +4,13 @@
 
 [[Getting started on Windows 10 (Hyper V)]]
 
-### Building
+**Building**
 
 [Native build](https://github.com/prplfoundation/prplMesh/blob/master/README.md)
 
 [Docker build](https://github.com/prplfoundation/prplMesh/blob/master/tools/docker/builder/README.md)
 
-### Running
+**Running**
 
 [Docker runner](https://github.com/prplfoundation/prplMesh/blob/master/tools/docker/runner/README.md)
 
