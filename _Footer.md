@@ -1,1 +1,1 @@
-![](https://www.iot-now.com/wp-content/uploads/2016/07/XgP1uf9j.png)
+![](https://www.comparethecloud.net/wp-content/uploads/2016/02/prpl.png)
