@@ -1,1 +1,1 @@
-![](https://bringyourownit.files.wordpress.com/2015/04/xgp1uf9j.png)
+![](https://www.iot-now.com/wp-content/uploads/2016/07/XgP1uf9j.png)
