@@ -72,5 +72,6 @@ sudo snap install slack --classic
 
 # Fixing disk size
 
-Hyper V will create a dynamically sized virtual disk for your VM with 11GB size by default. You can change that, but it won't change the fact that the guest OS still thinks the disk size is 11GB. You will soon get to low disk space issues by building more than one prplMesh environment, but no worries - we can resize the main partition using `fdisk`. If this doesn't work, first convert the disk to be fixed size, then follow this [guide](https://askubuntu.com/questions/116351/increase-partition-size-on-which-ubuntu-is-installed)
+Hyper V will create a dynamically sized virtual disk for your VM with 11GB size by default. You can change that, but it won't change the fact that the guest OS still thinks the disk size is 11GB. You will soon get to low disk space issues by building more than one prplMesh environment, but no worries - we can resize the main partition using `fdisk`.
+We first need to convert the disk to a new disk with fixed size (see edit disk once the VM is shut down) and then follow this [guide](https://askubuntu.com/questions/116351/increase-partition-size-on-which-ubuntu-is-installed)
 
