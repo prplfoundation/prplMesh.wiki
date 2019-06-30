@@ -75,6 +75,19 @@ sudo snap install slack --classic
 Hyper V will create a dynamically sized virtual disk for your VM with 11GB size by default. You can change that, but it won't change the fact that the guest OS still thinks the disk size is 11GB. You will soon get to low disk space issues by building more than one prplMesh environment, but no worries - we can resize the main partition using `fdisk`.
 We first need to convert the disk to a new disk with fixed size (see edit disk once the VM is shut down) and then follow this [guide](https://askubuntu.com/questions/116351/increase-partition-size-on-which-ubuntu-is-installed)
 
+# Shared folders
+Setting up a shared folder between the host and the guest is not as straight forward as it should be.
+Here's how to make it work ([reference tutorial](https://linuxhint.com/shared_folders_hypver-v_ubuntu_guest/)):
+1. Make sure SMB is enabled in your windows features
+2. Share a folder -> properties -> sharing -> share folder
+3. Write down the shared folder network path. For example, `\\MYLAPTOP\MyFolder`
+4. On the VM, try to ping MYLAPTOP to get its ip address. Write it down - IPADDR
+5. Install cifs-utils - `sudo apt install cifs-utils`
+6. create the mount directory - `mkdir ~/SharedFolder`
+7. mount it - `sudo mount -t cifs //<IPADDR>/<FOLDER> ~/SharedFolder -o user=<user>,domain=<domain>
+
+That's it! Hope you have shared folders and are as happy as I was.
+
 # Final thoughts
 
 At this point, you should be good to go! if you find a way to easily switch proxy settings, please let me know in the comments or edit this page. My current way is simply having 2 VMs - one for outside the office and one for the inside of it with proxy... Surely there's a better way :)
