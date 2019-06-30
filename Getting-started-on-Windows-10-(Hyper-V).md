@@ -88,7 +88,7 @@ Here's how to make it work ([reference tutorial](https://linuxhint.com/shared_fo
      Write it down - we'll refer to it as IPADDR
 5. Install cifs-utils - `sudo apt install cifs-utils`
 6. create the mount directory - `mkdir ~/SharedFolder`
-7. mount it - `sudo mount -t cifs //<IPADDR>/<FOLDER> ~/SharedFolder -o user=<user>,domain=<domain>
+7. mount it - `sudo mount -t cifs //<IPADDR>/<FOLDER> ~/SharedFolder -o user=<user>,domain=<domain>`
 
 That's it! Hope you have shared folders and are as happy as I was.
 
