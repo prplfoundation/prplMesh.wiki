@@ -81,7 +81,11 @@ Here's how to make it work ([reference tutorial](https://linuxhint.com/shared_fo
 1. Make sure SMB is enabled in your windows features
 2. Share a folder -> properties -> sharing -> share folder
 3. Write down the shared folder network path. For example, `\\MYLAPTOP\MyFolder`
-4. On the VM, try to ping MYLAPTOP to get its ip address. Write it down - IPADDR
+4. On the VM, find our the IP address of your host
+    - Method 1 - `nslookup <HOSTNAME>`
+    - Method 2 - `ping <HOSTNAME>`
+    
+     Write it down - we'll refer to it as IPADDR
 5. Install cifs-utils - `sudo apt install cifs-utils`
 6. create the mount directory - `mkdir ~/SharedFolder`
 7. mount it - `sudo mount -t cifs //<IPADDR>/<FOLDER> ~/SharedFolder -o user=<user>,domain=<domain>
