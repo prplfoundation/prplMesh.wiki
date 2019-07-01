@@ -29,6 +29,8 @@ If you are working behind a Proxy server - see proxy settings section
 - Use the internal switch (hyper v configuration)
 - Update proxy in the system - open network settings and set up manual proxy - check it is working in Firefox browser
 - [Update proxy for apt](https://askubuntu.com/questions/257290/configure-proxy-for-apt) - needed for `apt` commands which use a different proxy than the system (don't ask me why)
+- [Update proxy for docker](https://docs.docker.com/config/daemon/systemd/)
+- [Update proxy for docker containers (see the second answer)](https://stackoverflow.com/questions/47827496/how-to-configure-docker-container-proxy)
 
 ---
 
