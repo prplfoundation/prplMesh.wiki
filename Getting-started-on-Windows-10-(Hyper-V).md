@@ -6,7 +6,7 @@ Users who don't have a native Linux machine should refer to this guide, which ex
 # Prerequisites
 
 1. [Enable hyper_v](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v) in your operating system
-2. [Create Ubuntu 18.04 VM](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/quick-create-virtual-machine) - Use the quick create and select **Ubuntu 19.04 LTS**
+2. [Create Ubuntu 19.04 VM](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/quick-create-virtual-machine) - Use the quick create and select **Ubuntu 19.04 LTS**
 3. Once you get the prompt that "The virtual machine was created successfully", click **Edit settings**
 4. For best performance:
    * Processor --> Use the maximum number of processors (directly affects build time) - "Percent of total system resources" should be 100
