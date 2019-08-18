@@ -13,7 +13,7 @@ This image contains all the tools for both building and running prplMesh from wi
 - Copy [AllInitConfig_MAP.txt](https://github.com/prplfoundation/prplMesh/blob/dev/windows/framework/wfa/AllInitConfig_MAP.txt) to `C:\WiFi-TestSuite\cmds\WTS-MAP\`
 - Open Git bash
 - Login to docker - `docker login`
-- pull prplMesh-runner:windows - `./tools/docker/image-pull-sh -t windows`
+- pull prplMesh-runner:windows - `./tools/docker/image-pull.sh -t windows`
 
 # Building & Running
 
