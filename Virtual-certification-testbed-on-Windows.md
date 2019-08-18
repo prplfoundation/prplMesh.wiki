@@ -1,8 +1,12 @@
 # Overview
 
 Building and running prplMesh on Windows host is required for testing with WiFi Alliance WTS application which can run only on Windows.
-In order to run prplMesh on Windows, we use Docker for windows, and the windows image from [prplfoundationinc/prplmesh-runner](https://cloud.docker.com/u/prplfoundationinc/repository/docker/prplfoundationinc/prplmesh-runner).
-This image contains all the tools for both building and running prplMesh from within the container.
+
+This wiki explains how to run the certification testbed *virtually* on a single Windows machine in "dummy" mode.
+In this mode, `C:\WiFi-TestSuite\cmds\WTS-MAP\AllInitConfig_MAP.txt` is updated so that all devices are on `127.0.0.1` (localhost), each on a different port.
+We run a python script which replies `STATUS RUNNING\r\n` followed by `STATUS, SUCESS\r\n` on every command received and run it on all ports *except* for the DUT port.
+We build and run prplMesh using Docker desktop for Windows, create a container mapping port 5000 to the Windows host which is configured as the DUT port in the `AllInitConfig_MAP.txt` file.
+Finally, we run the `wts.exe` application, which starts sending CAPI commands to all of the testbed devices. Each device but the DOT is handled by the `wts-dummy.py` script. The DUT commands are received by prplMesh WTS CLI which runs on port 5000.
 
 # Prerequisites
 
@@ -13,7 +17,15 @@ This image contains all the tools for both building and running prplMesh from wi
 - Copy [AllInitConfig_MAP.txt](https://github.com/prplfoundation/prplMesh/blob/dev/windows/framework/wfa/AllInitConfig_MAP.txt) to `C:\WiFi-TestSuite\cmds\WTS-MAP\`
 - Open Git bash
 - Login to docker - `docker login`
-- pull prplMesh-runner:windows - `./tools/docker/image-pull.sh -t windows`
+- pull prplMesh-runner:windows - `./tools/docker/image-pull.sh -t windows` *
+
+---
+**NOTE**
+
+In order to run prplMesh on Windows, we use Docker for windows, and the windows image from [prplfoundationinc/prplmesh-runner](https://cloud.docker.com/u/prplfoundationinc/repository/docker/prplfoundationinc/prplmesh-runner).
+This image contains all the tools for both building and running prplMesh from within the container.
+
+---
 
 # Building & Running
 
