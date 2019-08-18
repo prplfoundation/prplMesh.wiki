@@ -10,7 +10,7 @@
 
 [Docker builder & runner](https://github.com/prplfoundation/prplMesh/blob/master/tools/docker/README.md)
 
-[[Running on Windows]]
+[[Virtual certification testbed on Windows]]
 
 ## Documentation
 [[prplMesh Architecture]]
