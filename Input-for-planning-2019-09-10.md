@@ -10,6 +10,8 @@ In addition, there is a meta-goal 0 of process improvements.
 
 Here is a list of epics we could work on in the coming month, with an indication of which goal (0-3) they work towards.
 
+- **topology discovery**: current implementation is good enough for certification, but not really a workable solution.
+(**3**)
 - **beerocks_analyzer**: this is a Python script that uses the BML interface to query the controller database and graphically shows the topology.
 It needs to be updated to work with the containers, and it hasn't been used in a while so it may be broken.
 With this, a nice demo can be made of the prplMesh controller with an off-the-shelf agent.
