@@ -131,7 +131,7 @@ export STAGING_DIR=/home/$USER/openwrt/staging_dir/target-arm_cortex-a9+vfpv3_mu
 Next, build with the toolchain file:
 
 ```sh
-./prplMesh/tools/maptools.py build map -f MSGLIB=zmq BUILD_TESTS=ON CMAKE_BUILD_TYPE=Debug CMAKE_TOOLCHAIN_FILE=./prplMesh/tools/cmake/toolchain/turris-omnia.cmake 
+CMAKE_TOOLCHAIN_FILE=./prplMesh/tools/cmake/toolchain/turris-omnia.cmake ./prplMesh/tools/maptools.py build map -f MSGLIB=zmq BUILD_TESTS=ON CMAKE_BUILD_TYPE=Debug 
 ```
 
 Currently the builds fails on undefined references, I'll update this page when it's working.
