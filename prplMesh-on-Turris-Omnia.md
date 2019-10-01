@@ -14,6 +14,7 @@ Check openwrt's page if you use another distro: <https://openwrt.org/docs/guide-
 ```sh
 git clone https://github.com/openwrt/openwrt.git
 cd openwrt
+OPENWRT_DIR=$(pwd) # we will need it later
 ```
 
 
@@ -30,12 +31,15 @@ cd openwrt
 
 Make a .config file with the following content:
 
-```
+```sh
 CONFIG_TARGET_mvebu=y
 CONFIG_TARGET_mvebu_cortexa9=y
 CONFIG_TARGET_mvebu_cortexa9_DEVICE_cznic_turris-omnia=y
 CONFIG_DEVEL=y
 CONFIG_TOOLCHAINOPTS=y
+CONFIG_BUSYBOX_CUSTOM=y
+CONFIG_BUSYBOX_CONFIG_FEATURE_GETOPT_LONG=y
+CONFIG_BUSYBOX_CONFIG_GETOPT=y
 CONFIG_GCC_USE_EMBEDDED_PATH_REMAP=y
 # CONFIG_GCC_USE_VERSION_7 is not set
 CONFIG_GCC_USE_VERSION_8=y
@@ -90,6 +94,7 @@ CONFIG_TARGET_EXT4_BLOCKSIZE_4K=y
 CONFIG_TARGET_EXT4_RESERVED_PCT=0
 CONFIG_TARGET_IMAGES_GZIP=y
 CONFIG_TARGET_ROOTFS_EXT4FS=y
+CONFIG_TARGET_ROOTFS_PARTSIZE=300
 CONFIG_TARGET_ROOTFS_TARGZ=y
 ```
 
@@ -117,21 +122,49 @@ git checkout dev/turris-omnia-support
 
 ```
 
-Edit `tools/cmake/toolchain/turris-omnia.cmake` and change `PLATFORM_BASE_DIR` to point to your openwrt repo (adapt `PLATFORM_BUILD_NAME` and `PLATFORM_TOOLCHAIN` if needed).
+Edit `tools/cmake/toolchain/turris-omnia.cmake` and change `PLATFORM_BASE_DIR` to point to your openwrt local repo.
 
 
 ## Build prplMesh
 
-First export STAGING<sub>DIR</sub> to OpenWRT's staging directory, something like:
+Next, set the `STAGING_DIR` and build with the toolchain file (adapt the `STAGING_DIR` value if needed):
 
 ```sh
-export STAGING_DIR=/home/$USER/openwrt/staging_dir/target-arm_cortex-a9+vfpv3_musl_eabi/
+STAGING_DIR="${OPENWRT_DIR}/staging_dir/target-arm_cortex-a9+vfpv3_musl_eabi/" CMAKE_TOOLCHAIN_FILE=./prplMesh/tools/cmake/toolchain/turris-omnia.cmake ./prplMesh/tools/maptools.py build map -f MSGLIB=zmq BUILD_TESTS=ON CMAKE_BUILD_TYPE=Debug
 ```
 
-Next, build with the toolchain file:
+
+## Copy files to the device in `/opt/beerocks`
+
+If you can connect to your device through SSH, you can do something like this (replace `USER_DEVICE` with your username and device IP):
 
 ```sh
-CMAKE_TOOLCHAIN_FILE=./prplMesh/tools/cmake/toolchain/turris-omnia.cmake ./prplMesh/tools/maptools.py build map -f MSGLIB=zmq BUILD_TESTS=ON CMAKE_BUILD_TYPE=Debug 
+USER_DEVICE=root@192.168.1.1
+ssh "$USER_DEVICE"  mkdir -p /opt/beerocks
+scp -r build/install/* "$USER_DEVICE":/opt/beerocks
 ```
 
-Currently the builds fails on undefined references, I'll update this page when it's working.
+
+## Run it on the device
+
+Currently, `LD_LIBRARY_PATH` has to be set to `/opt/beerocks/lib` to be able to use the binaries. That will be fixed in the future.
+
+The `prplMesh` utils scripts already sets it for you, so you can just do:
+
+```sh
+/opt/beerocks/scripts/prplmesh_utils.sh start
+```
+
+You can check the status with:
+
+```sh
+/opt/beerocks/scripts/prplmesh_utils.sh status
+```
+
+It should say "XXX agent operational". If it doesn't, check if you wireless interfaces are up (either through the `luci` web interface, or with its command-line counterpart `uci`).
+
+If you want to use `beerocks_cli`:
+
+```sh
+LD_LIBRARY_PATH=/opt/beerocks/lib /opt/beerocks/bin/beerocks_cli
+```
