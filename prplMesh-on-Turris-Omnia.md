@@ -155,6 +155,9 @@ The `prplMesh` utils scripts already sets it for you, so you can just do:
 /opt/beerocks/scripts/prplmesh_utils.sh start
 ```
 
+
+## Checking that it works
+
 You can check the status with:
 
 ```sh
@@ -163,8 +166,15 @@ You can check the status with:
 
 It should say "XXX agent operational". If it doesn't, check if you wireless interfaces are up (either through the `luci` web interface, or with its command-line counterpart `uci`).
 
+
+### CLI
+
 If you want to use `beerocks_cli`:
 
 ```sh
 LD_LIBRARY_PATH=/opt/beerocks/lib /opt/beerocks/bin/beerocks_cli
 ```
+
+Once you're connected, you can check the content of the connection map by issuing `bml_conn_map`.
+
+You can also try if connecting a client works by connecting a device to the advertised SSID, then check that it was added on the connection map (it should have been).
