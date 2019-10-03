@@ -155,6 +155,19 @@ The `prplMesh` utils scripts already sets it for you, so you can just do:
 /opt/beerocks/scripts/prplmesh_utils.sh start
 ```
 
+On a repeater, only the agent should be started, which can be done with the following command.
+
+```sh
+/opt/beerocks/scripts/prplmesh_utils.sh -m A start
+```
+
+Currently, there are a number of caveats for the device setup.
+
+- Autoconfiguration doesn't work yet. Therefore, you should preconfigure the device with the required APs, and make sure the gateway and repeaters have the same configuration.
+- Wireless backhaul hasn't been tested, so you should probably stick to wired backhaul. The default config file sets wired backhaul.
+- The default configuration uses `br-lan` as the bridge inteface. Make sure that a bridge with that name exists, and that the APs and the wired backhaul link are in that bridge.
+- The backhaul interface must have a different MAC address than the bridge interface. The (wired) backhaul interface is configured as `eth1` by default, so make sure the bridge has a different MAC address than eth1.
+
 
 ## Checking that it works
 
@@ -176,5 +189,7 @@ LD_LIBRARY_PATH=/opt/beerocks/lib /opt/beerocks/bin/beerocks_cli
 ```
 
 Once you're connected, you can check the content of the connection map by issuing `bml_conn_map`.
+
+When the agent is started up in a repeater, it should show up in the connection map.
 
 You can also try if connecting a client works by connecting a device to the advertised SSID, then check that it was added on the connection map (it should have been).
