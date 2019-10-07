@@ -193,3 +193,7 @@ Once you're connected, you can check the content of the connection map by issuin
 When the agent is started up in a repeater, it should show up in the connection map.
 
 You can also try if connecting a client works by connecting a device to the advertised SSID, then check that it was added on the connection map (it should have been).
+
+### beerocks_analyzer
+You can also use the analyzer to check the connection map for changes.
+You need to use the branch `bugfix/revive-beerocks_analyzer`, and follow [the README](https://github.com/prplfoundation/prplMesh/blob/bugfix/revive-beerocks_analyzer/tools/beerocks_analyzer/README.md).
