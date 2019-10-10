@@ -48,7 +48,10 @@ make defconfig
 ```sh
 make
 ```
+The generated images will be in `bin/targets/mvebu/cortexa9/`.
 
+Once you flashed the new image, make sure to add an SSH public key to the list of authorized keys, so that you can later login with SSH.
+You can do so on the web interface by navigating to `System -> Administration -> SSH-Keys`.
 
 # Cross-compile prplMesh for the Turris Omnia
 
