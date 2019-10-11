@@ -10,6 +10,8 @@
 
 [Docker builder & runner](https://github.com/prplfoundation/prplMesh/blob/master/tools/docker/README.md)
 
+[prplMesh on the Turris Omnia](https://github.com/prplfoundation/prplMesh/wiki/prplMesh-on-Turris-Omnia)
+
 [[Virtual certification testbed on Windows]]
 
 ## Documentation
