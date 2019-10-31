@@ -50,6 +50,30 @@ make
 ```
 The generated images will be in `bin/targets/mvebu/cortexa9/`.
 
+# Flash
+
+The instructions below come from [the device page](https://openwrt.org/toh/turris/turris_omnia).
+
+## USB
+
+Prepare a USB key with a FAT32 / ext2/3/4 / btrfs / XFS filesystem.
+Note that not all USB keys are recognized by the device. 
+If the device reboots very quickly after the flashing procedure began, try again with another USB key.
+
+- Copy the generated medkit and sysupgrade files from `bin/targets/mvebu/cortexa9/` to the root of you USB key.
+If you choose to rename the medkit file (you don't need to), make sure it still matches "omnia-medkit*.tar.gz".
+- Disconnect every other USB key from the Turris Omnia and plug you USB key in.
+- Power on the device and hold down the reset button until 4 LEDs are on, then release.
+- Wait approximately 2 minutes for the Turris Omnia to flash itself with the temporary image, during which LEDs will change multiple times.
+
+- Once the flashing is done, connect a computer to the Omnia and apply the sysupgrade:
+```
+ ssh root@192.168.1.1; mount /dev/sda1 /mnt; sysupgrade /mnt/openwrt-mvebu-turris-omnia-sysupgrade.img.gz
+```
+- Wait another minute for the final OpenWrt image to be flashed. The Turris Omnia will reboot itself and you can remove the flash drive.
+
+## SSH key
+
 Once you flashed the new image, make sure to add an SSH public key to the list of authorized keys, so that you can later login with SSH.
 You can do so on the web interface by navigating to `System -> Administration -> SSH-Keys`.
 
