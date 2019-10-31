@@ -91,7 +91,17 @@ Here's how to make it work ([reference tutorial](https://linuxhint.com/shared_fo
 5. Install cifs-utils - `sudo apt install cifs-utils`
 6. create the mount directory - `mkdir ~/SharedFolder`
 7. mount it - `sudo mount -t cifs //<IPADDR>/<FOLDER> ~/SharedFolder -o user=<user>,domain=<domain>`
+8. optional - enable automount - see https://wiki.ubuntu.com/MountWindowsSharesPermanently
+To summarize - just add the following (replace your credentials) to `/etc/fstab`:
+```bash
+//<HOSTNAME>/<SHARE> <local folder> cifs user=<USER>,password=<PASSWORD>,domain=ger
+```
 
+For example:
+```bash
+
+//TBELIYAH-MOBL/Users/tbeliyah/Documents/work /home/tbeliyah/mnt cifs user=tbeliyah,password=*********,domain=ger
+```
 That's it! Hope you have shared folders and are as happy as I was.
 
 # Final thoughts
