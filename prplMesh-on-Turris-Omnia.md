@@ -54,13 +54,16 @@ The generated images will be in `bin/targets/mvebu/cortexa9/`.
 
 The instructions below come from [the device page](https://openwrt.org/toh/turris/turris_omnia).
 
+Note that there is currently an issue with the medkit generated from the master branch when you try to replace TurrisOS with OpenWRT. When instructed to use the medkit, use the one from [the website](http://downloads.openwrt.org/releases/18.06.4/targets/mvebu/cortexa9/omnia-medkit-openwrt-18.06.4-mvebu-cortexa9-turris-omnia-initramfs.tar.gz) and not the one you built.
+
 ## USB
 
 Prepare a USB key with a FAT32 / ext2/3/4 / btrfs / XFS filesystem.
 Note that not all USB keys are recognized by the device. 
 If the device reboots very quickly after the flashing procedure began, try again with another USB key.
 
-- Copy the generated medkit and sysupgrade files from `bin/targets/mvebu/cortexa9/` to the root of you USB key.
+- Copy the sysupgrade file you generated from `bin/targets/mvebu/cortexa9/` to the root of you USB key.
+- Copy the medkit file from [the website](http://downloads.openwrt.org/releases/18.06.4/targets/mvebu/cortexa9/omnia-medkit-openwrt-18.06.4-mvebu-cortexa9-turris-omnia-initramfs.tar.gz) to the root of you USB key.
 If you choose to rename the medkit file (you don't need to), make sure it still matches "omnia-medkit*.tar.gz".
 - Disconnect every other USB key from the Turris Omnia and plug you USB key in.
 - Power on the device and hold down the reset button until 4 LEDs are on, then release.
@@ -71,6 +74,54 @@ If you choose to rename the medkit file (you don't need to), make sure it still 
  ssh root@192.168.1.1; mount /dev/sda1 /mnt; sysupgrade /mnt/openwrt-mvebu-turris-omnia-sysupgrade.img.gz
 ```
 - Wait another minute for the final OpenWrt image to be flashed. The Turris Omnia will reboot itself and you can remove the flash drive.
+
+## TFTP
+
+You need a computer running a dhcp and tftp server connected to the WAN port of the device.
+
+Here is an example tftp configuration file for Debian/Ubuntu:
+```
+# /etc/default/tftpd-hpa 
+  
+TFTP_USERNAME="tftp" 
+TFTP_DIRECTORY="/srv/tftp" 
+TFTP_ADDRESS="0.0.0.0:69" 
+TFTP_OPTIONS="--secure"
+```
+And here is an example configuration file for dhcpd:
+```
+subnet 192.168.1.0 netmask 255.255.255.0 {
+    range 192.168.1.10 192.168.1.20;
+    option routers 192.168.1.254;
+
+    next-server 192.168.1.254;
+    option tftp-server-name "192.168.1.254";
+}
+```
+In this example, the computer uses the IP `192.168.1.254`.
+
+- Extract the [medkit file from the website](http://downloads.openwrt.org/releases/18.06.4/targets/mvebu/cortexa9/omnia-medkit-openwrt-18.06.4-mvebu-cortexa9-turris-omnia-initramfs.tar.gz) and copy dtb + zImage to your TFTP server (rename if desired).
+- Start both services: 
+```
+systemctl start isc-dhcp-server
+systemctl start tftpd-hpa
+```
+- Connect Turris Omnia WAN port to your dhcp/tftp server.
+- Connect serial console and interrupt U-Boot. To do so you need to get to U-Boot prompt by hitting enter several times early after powering up till you see '⇒' prompt. Once you get there, enter the following commands one at a time:
+```
+dhcp
+setenv serverip 192.168.1.254
+tftpboot 0x01000000 zImage
+tftpboot 0x02000000 dtb
+bootz 0x01000000 - 0x02000000
+```
+- OpenWrt will now boot from ramdisk. Connect a computer to one of the lan ports (the Omnia will be at `192.168.1.1`).
+- Download `openwrt-mvebu-turris-omnia-sysupgrade.img.gz` (the one you built locally) to `/tmp/` via scp (or wget if WAN connection is available):
+```
+scp openwrt-mvebu-cortexa9-cznic_turris-omnia-sysupgrade.img.gz root@192.168.1.1:/tmp
+```
+- do `openwrt-mvebu-cortexa9-cznic_turris-omnia-sysupgrade.img.gz`
+- Wait another minute for the final OpenWrt image to be flashed. The Turris Omnia will reboot itself.
 
 ## SSH key
 
