@@ -6,7 +6,7 @@ See https://github.com/prplfoundation/prplMesh/milestone/4 for details.
 
 Almost all features required for controller certification are finished. Only one remains open, see https://github.com/prplfoundation/prplMesh/pull/266
 
-Most tests have passed.
+Most tests have passed, logs are kept in ownCloud, see https://ftp.essensium.com/owncloud/index.php/s/ketl3eFhIgwcweZ
 
 
 ## OpenWrt / Turris Omnia
