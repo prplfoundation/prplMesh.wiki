@@ -58,7 +58,7 @@ Note that there is currently an issue with the medkit generated from the master 
 
 ## USB
 
-Prepare a USB key with a FAT32 / ext2/3/4 / btrfs / XFS filesystem.
+Prepare a USB key with an ext2/3/4 filesystem.
 Note that not all USB keys are recognized by the device. 
 If the device reboots very quickly after the flashing procedure began, try again with another USB key.
 
@@ -71,7 +71,9 @@ If you choose to rename the medkit file (you don't need to), make sure it still 
 
 - Once the flashing is done, connect a computer to the Omnia and apply the sysupgrade:
 ```
- ssh root@192.168.1.1; mount /dev/sda1 /mnt; sysupgrade /mnt/openwrt-mvebu-turris-omnia-sysupgrade.img.gz
+ssh root@192.168.1.1
+mount /dev/sda1 /mnt
+sysupgrade /mnt/openwrt-mvebu-turris-omnia-sysupgrade.img.gz
 ```
 - Wait another minute for the final OpenWrt image to be flashed. The Turris Omnia will reboot itself and you can remove the flash drive.
 
