@@ -4,7 +4,7 @@
 
 [[Getting started on Windows 10 (Hyper V)]]
 
-**Building & running**
+### Building & running
 
 [Native build](https://github.com/prplfoundation/prplMesh/blob/master/README.md)
 
@@ -20,3 +20,13 @@
 [Slides & Design documents](https://github.com/prplfoundation/prplMesh/tree/master/documentation)
 
 [[Certification testbed results]]
+
+## Development
+
+[[Development status]]
+
+[[prplMesh on Turris Omnia]]
+
+### Optimizations
+
+[[Code Size analysis]]
