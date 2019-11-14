@@ -9,9 +9,9 @@ The CLI is not mandatory, so that's an additional 400KB - and if we don't need t
 Finally, Intel VS messages can be removed for a non-Intel solution. This would save an additional ~500KB on the controller and agent (1MB total).
 
 ## Bottom line
- - GW running controller & agent (full solution) + controller algorithms - ~4MB or **3MB w/a Intel VS**
- - GW running controller & agent (full solution), no controller algorithms - ~2.5MB or **1.5MB w/a Intel VS**
- - Repeater / Extender - ~2MB or **1.5MB w/a Intel VS**
+ - GW running controller & agent (full solution) + controller algorithms - ~4MB or **3MB w/o Intel VS**
+ - GW running controller & agent (full solution), no controller algorithms - ~2.5MB or **1.5MB w/o Intel VS**
+ - Repeater / Extender - ~2MB or **1.5MB w/o Intel VS**
 
 # Detailed code size analysis
 Taken on master latest - [commit af1037](https://github.com/prplfoundation/prplMesh/commit/f9c09bfe674f2981135fac8c401027f370af1037)
