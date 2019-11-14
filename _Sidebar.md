@@ -25,8 +25,4 @@
 
 [[Development status]]
 
-[[prplMesh on Turris Omnia]]
-
-### Optimizations
-
 [[Code Size analysis]]
