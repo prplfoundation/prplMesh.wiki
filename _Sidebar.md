@@ -12,7 +12,7 @@
 
 [prplMesh on the Turris Omnia](https://github.com/prplfoundation/prplMesh/wiki/prplMesh-on-Turris-Omnia)
 
-[prplMesh on the RAX40 (Nighthawk)](https://github.com/prplfoundation/prplMesh/wiki/prplMesh-on-nighthawk)
+[prplMesh on the RAX40 (Nighthawk)](https://github.com/prplfoundation/prplMesh/wiki/prplMesh-on-Nighthawk-RAX40)
 
 [[Virtual certification testbed on Windows]]
 
