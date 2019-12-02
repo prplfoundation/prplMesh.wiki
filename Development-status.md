@@ -2,18 +2,15 @@ This page gives a high-level overview of the prplMesh development status
 
 ## Certifiable controller on Ubuntu NUC
 
-See https://github.com/prplfoundation/prplMesh/milestone/4 for details.
-
-Almost all features required for controller certification are finished. Only one remains open, see https://github.com/prplfoundation/prplMesh/pull/266
-
-Most tests have passed, logs are kept in ownCloud, see https://ftp.essensium.com/owncloud/index.php/s/ketl3eFhIgwcweZ
+All controller certification tests pass with the source code tag [`r1-controller-certifiable-1`](https://github.com/prplfoundation/prplMesh/releases/tag/r1-controller-certifiable-1).
+Logs are kept in ownCloud, see https://ftp.essensium.com/owncloud/index.php/s/ketl3eFhIgwcweZ
 
 
 ## OpenWrt / Turris Omnia
 
 For the OpenWrt targets, the Turris Omnia is the main platform, but we also test with GL.inet BL1300.
 
-For the time being, the setup is still a little bit complicated. It is explained on [a separate wiki page](prplMesh-on-Turris-Omnia). The changes needed for this are on a separate branch and are being merged into master. Both controller and agent work on OpenWrt.
+[A separate wiki page](prplMesh-on-Turris-Omnia) explains how to build and run on Turris Omnia.
 
 On the controller side, the only feature that works is client steering using 11k beacon requests. Currently this is still using vendor-specific messages to some extent, but they are being converted to EasyMesh messages.
 
@@ -29,9 +26,9 @@ Only wired backhaul is tested at the moment.
 
 ## prplWrt / Netgear Nighthawk RAX40
 
-We also do tests on the Netgear Nighthawk RAX40 using prplWrt (i.e. OpenWrt with additional feeds). See https://git.prpl.dev/prplwrt/prplwrt/wikis/getstarted for setting up.
+We also do tests on the Netgear Nighthawk RAX40 using [prplWrt (i.e. OpenWrt with additional feeds)](https://git.prpl.dev/prplwrt/prplwrt/wikis/getstarted).
 
-This work has just started.
+[A separate wiki page](prplMesh-on-Nighthawk-RAX40) explains how to build and run on Nighthawk RAX40.
 
 The same features as OpenWrt are supported.
 
