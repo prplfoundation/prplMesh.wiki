@@ -132,53 +132,57 @@ You can do so on the web interface by navigating to `System -> Administration ->
 
 # Cross-compile prplMesh for the Turris Omnia
 
+1. clone prplmesh
 
-## Checkout the Turris Omnia development branch:
-
-From prplMesh's repo:
-
-```sh
-git checkout dev/turris-omnia-support
-
+```bash
+git clone https://github.com/prplfoundation/prplMesh.git
+cd prplMesh
 ```
 
-Edit `tools/cmake/toolchain/turris-omnia.cmake` and change `PLATFORM_BASE_DIR` to point to your openwrt local repo.
-
-
-## Build prplMesh
-
-Next, set the `STAGING_DIR` and build with the toolchain file (adapt the `STAGING_DIR` value if needed):
-
-```sh
-STAGING_DIR="${OPENWRT_DIR}/staging_dir/target-arm_cortex-a9+vfpv3_musl_eabi/" CMAKE_TOOLCHAIN_FILE=./prplMesh/tools/cmake/toolchain/turris-omnia.cmake ./prplMesh/tools/maptools.py build map -f MSGLIB=zmq BUILD_TESTS=ON CMAKE_BUILD_TYPE=Debug
+2. Prepare ~/external_toolchain.sh
+```bash
+cat ~/external_toolchain.sh
+#!/bin/sh
+export PRPLMESH_PLATFORM_TYPE=openwrt
+export PRPLMESH_PLATFORM_BASE_DIR=<path_to_openwrt>
+export PRPLMESH_PLATFORM_BUILD_NAME=target-arm_cortex-a9+vfpv3_musl_eabi
+export STAGING_DIR=${PRPLMESH_PLATFORM_BASE_DIR}/staging_dir/${PRPLMESH_PLATFORM_BUILD_NAME}
+export PRPLMESH_PLATFORM_TOOLCHAIN=toolchain-arm_cortex-a9+vfpv3_gcc-8.3.0_musl_eabi
+export PRPLMESH_PLATFORM_TOOLCHAIN_PREFIX=arm-openwrt-linux-muslgnueabi-
+export CMAKE_TOOLCHAIN_FILE=./tools/cmake/toolchain/openwrt.cmake
 ```
 
+Replace <path_to_openwrt> to point to your local openwrt build.
 
-## Copy files to the device in `/opt/beerocks`
+3. Build prplMesh
+
+```
+source external_toolchain.sh
+cmake -Bbuild -DCMAKE_TOOLCHAIN_FILE="${CMAKE_TOOLCHAIN_FILE}" -S.
+make -C build
+```
+
+## Copy files to the device in `/opt/prplmesh`
 
 If you can connect to your device through SSH, you can do something like this (replace `USER_DEVICE` with your username and device IP):
 
 ```sh
 USER_DEVICE=root@192.168.1.1
-ssh "$USER_DEVICE"  mkdir -p /opt/beerocks
-scp -r build/install/* "$USER_DEVICE":/opt/beerocks
+ssh "$USER_DEVICE"  mkdir -p /opt/prplmesh
+scp -r build/out/* "$USER_DEVICE":/opt/prplmesh
 ```
 
 
 ## Run it on the device
 
-Currently, `LD_LIBRARY_PATH` has to be set to `/opt/beerocks/lib` to be able to use the binaries. That will be fixed in the future.
-
-The `prplMesh` utils scripts already sets it for you, so you can just do:
-
 ```sh
-/opt/beerocks/scripts/prplmesh_utils.sh start
+/opt/prplmesh/scripts/prplmesh_utils.sh start
 ```
 
 On a repeater, only the agent should be started, which can be done with the following command.
 
 ```sh
-/opt/beerocks/scripts/prplmesh_utils.sh -m A start
+/opt/prplmesh/scripts/prplmesh_utils.sh -m A start
 ```
 
 Currently, there are a number of caveats for the device setup.
@@ -194,7 +198,7 @@ Currently, there are a number of caveats for the device setup.
 You can check the status with:
 
 ```sh
-/opt/beerocks/scripts/prplmesh_utils.sh status
+/opt/prplmesh/scripts/prplmesh_utils.sh status
 ```
 
 It should say "XXX agent operational". If it doesn't, check if you wireless interfaces are up (either through the `luci` web interface, or with its command-line counterpart `uci`).
@@ -205,7 +209,7 @@ It should say "XXX agent operational". If it doesn't, check if you wireless inte
 If you want to use `beerocks_cli`:
 
 ```sh
-LD_LIBRARY_PATH=/opt/beerocks/lib /opt/beerocks/bin/beerocks_cli
+/opt/prplmesh/bin/beerocks_cli
 ```
 
 Once you're connected, you can check the content of the connection map by issuing `bml_conn_map`.
