@@ -16,9 +16,13 @@ Logs are kept in ownCloud, see https://ftp.essensium.com/owncloud/index.php/s/ke
 
 ## OpenWrt
 
-For the OpenWrt targets, the Turris Omnia is the main platform, but we also test with GL.inet BL1300.
+For the OpenWrt targets, the Turris Omnia is the main platform, but we also test with GL.inet B1300.
 
 [A separate wiki page](prplMesh-on-Turris-Omnia) explains how to build and run on Turris Omnia.
+
+The instructions, binaries and UCI configs for Gl.Inet B1300 can be found here:<br>
+https://github.com/prplfoundation/prplMesh/tree/dev/glinet-b1300-support/documentation/glinet_b1300 <br>
+(Note that the code is still on a branch)
 
 On the controller side, the only feature that works is client steering using 11k beacon requests. Currently this is still using vendor-specific messages to some extent, but they are being converted to EasyMesh messages.
 
