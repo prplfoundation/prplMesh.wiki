@@ -62,6 +62,13 @@ A.K.A. AX3000, AX 4-stream
 
 Amazon: [US](https://www.amazon.com/dp/B07PCMG75T) [DE](https://www.amazon.de/gp/product/B07NCR8696) [UK](https://www.amazon.co.uk/NETGEAR-Nighthawk-4-Stream-Router-Medium/dp/B01IX2AO48/) [ES](https://www.amazon.es/Netgear-RAX40-100PES-Nighthawk-Velocidad-standard/dp/B07NCR8696/) [FR](https://www.amazon.fr/NETGEAR-Nighthawk-Routeur-maisons-intelligentes/dp/B07NCR8696/)
 
+### [Gl.Inet B1300](https://www.gl-inet.com/products/gl-b1300/)
+AC Gigabit Router, 400Mbps(2.4G)+867Mbps(5G) High Speed, DDR3L 256MB RAM/32MB Flash ROM
+
+Amazon: [US](https://www.amazon.com/dp/B079FJKZV8) [DE](https://www.amazon.de/gp/product/B079FJKZV8) [UK](https://www.amazon.co.uk/dp/B079FJKZV8) [ES](https://www.amazon.es/dp/B079FJKZV8) [FR](https://www.amazon.fr/dp/B079FJKZV8)
+
+Direct E-Mail order from Gl.Inet, OpenWRT preinstalled (click "Buy Minim Kit"): https://www.gl-inet.com/solutions/minim/
+
 ## Planning
 
 ### Single Code Base
