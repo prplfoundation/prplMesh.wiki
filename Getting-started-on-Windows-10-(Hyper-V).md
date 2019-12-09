@@ -65,7 +65,7 @@ For more information on running prplMesh in containers, see [docker runner](http
 sudo apt update
 sudp apt upgrade
 sudo apt install gdb curl gcc cmake binutils git autoconf autogen libtool pkg-config \
-	libreadline-dev libncurses-dev libssl-dev libjson-c-dev libnl-genl3-dev libzmq3dev \
+	libreadline-dev libncurses-dev libssl-dev libjson-c-dev libnl-genl-3-dev libzmq3-dev \
 	python python-yaml python-paramiko repo docker.io
 sudo apt install wireshark 
 sudo snap install code
