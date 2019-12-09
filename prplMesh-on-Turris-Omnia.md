@@ -158,7 +158,7 @@ Replace <path_to_openwrt> to point to your local openwrt build.
 
 ```
 source external_toolchain.sh
-cmake -B build -DCMAKE_TOOLCHAIN_FILE="${CMAKE_TOOLCHAIN_FILE}" -S .
+cmake -Bbuild -DCMAKE_TOOLCHAIN_FILE="${CMAKE_TOOLCHAIN_FILE}" -H.
 make -C build
 ```
 
