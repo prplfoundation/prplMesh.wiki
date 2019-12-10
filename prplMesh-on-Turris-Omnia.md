@@ -170,6 +170,7 @@ If you can connect to your device through SSH, you can do something like this (r
 USER_DEVICE=root@192.168.1.1
 ssh "$USER_DEVICE"  mkdir -p /opt/prplmesh
 scp -r build/out/* "$USER_DEVICE":/opt/prplmesh
+scp -r build/out/lib/* "$USER_DEVICE":/usr/lib
 ```
 
 
