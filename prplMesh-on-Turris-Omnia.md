@@ -143,7 +143,7 @@ cd prplMesh
 ```bash
 cat ~/external_toolchain.sh
 #!/bin/sh
-export PRPLMESH_PLATFORM_TYPE=openwrt
+export PRPLMESH_PLATFORM_TYPE=turris-omnia
 export PRPLMESH_PLATFORM_BASE_DIR=<path_to_openwrt>
 export PRPLMESH_PLATFORM_BUILD_NAME=target-arm_cortex-a9+vfpv3_musl_eabi
 export STAGING_DIR=${PRPLMESH_PLATFORM_BASE_DIR}/staging_dir/${PRPLMESH_PLATFORM_BUILD_NAME}
