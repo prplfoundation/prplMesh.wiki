@@ -1,4 +1,6 @@
-This page gives a high-level overview of the prplMesh development status
+This page gives a high-level overview of the prplMesh development status.
+
+A [shorter-term sprint planning](https://trello.com/b/LYqZPvqT/prplmesh-agile-board) is kept on an agile board.
 
 # Table of Contents
 1. [Certifiable controller on Ubuntu NUC](#Certifiable-controller-on-Ubuntu-NUC)
