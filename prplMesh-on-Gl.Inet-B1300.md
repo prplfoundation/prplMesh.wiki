@@ -63,10 +63,11 @@ Example:
 - Point your WEB browser to http://192.168.1.1 (you should see the firmware upgrade UI)
 - Use the WEB browser UI to upload and flash the new firmware.
 ## Method 2 (Using TFTP):
-- Copy the firmware file to the TFTP server folder
+- Set up a TFTP server on your PC (unless already have one)
+- Copy the firmware file to the TFTP server root folder
 - Rename the firmware file to "lede-gl-b1300.bin"
 - Power cycle Gl.Inet B1300
-- Use TFTP logs or wait approximately 20sec till the upload is complete
+- Use TFTP logs or wait approximately 20sec till the device boots and the upload is complete
 - Use ping, SSH client or WEB browser to determine when flashing is complete and OpenWRT firmware has booted.
 
 
