@@ -22,7 +22,7 @@ _Note: the most of the hostapd work is now done in prplWRT repo (not OpenWRT)._<
 _Here is the repo URL: https://git.prpl.dev/prplmesh/prplwrt.git_<br>
 _Use the prplWRT repo if you can, but beware the instructions are not yet tested and/or updated and you'll need a few files from the old OpenWRT repo linked below._<br>
 ```sh
-git clone https://github.com/prplfoundation/openwrt.git --branch prplmesh-glinet-b1300
+git clone git@github.com:dob71/openwrt.git --branch prplmesh-glinet-b1300
 cd openwrt
 ```
 
