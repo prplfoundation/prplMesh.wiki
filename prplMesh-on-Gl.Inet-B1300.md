@@ -81,8 +81,10 @@ Example:
   DHCP instead of the static IP assignment. You can use the example config files below.<br>
   Router config: ```owrt-cfg-gateway.tar.gz```<br>
   Extender config: ```owrt-cfg-extender.tar.gz```<br>
-  They are located in the root of the openwrt folder.
-- Make sure both radios are enabled and at least one Wireless SSID is configured on each
+  They are located in the root of the openwrt repo folder. The files can be applied using the device WEB UI<br>
+  `UPLOAD ARCHIVE...` button on the `System`->`Backup/Flash Firmware` page.
+- Make sure both radios are enabled and at least one Wireless SSID is configured on each<br>
+  _Note: If you are setting up both, router and extender set the same SSIDs on both (auto-configuration isn't working yet)_
 - Configure your own unique MAC address on the LAN bridge interface, example:
   ```sh
   uci set network.lan.macaddr="00:01:02:03:04:F0"
@@ -113,18 +115,21 @@ Example:
   ```
 
 # Cross-compile prplMesh for Gl.Inet B1300
-- Prepare ~/external_toolchain.sh<br>
+- Prepare ~/prplmesh_build_vars.sh<br>
   Run this while in openwrt folder or replace ${PWD} with the full path to that folder.
   ```sh
-  cat <<EOF > ~/external_toolchain.sh
+  cat <<EOF > ~/prplmesh_build_vars.sh
   #!/bin/sh
-  export PRPLMESH_PLATFORM_TYPE=openwrt
   export PRPLMESH_PLATFORM_BASE_DIR=${PWD}
   export PRPLMESH_PLATFORM_BUILD_NAME=target-arm_cortex-a7+neon-vfpv4_musl_eabi
-  export STAGING_DIR=${PRPLMESH_PLATFORM_BASE_DIR}/staging_dir/${PRPLMESH_PLATFORM_BUILD_NAME}
+  export STAGING_DIR=\${PRPLMESH_PLATFORM_BASE_DIR}/staging_dir/${PRPLMESH_PLATFORM_BUILD_NAME}
   export PRPLMESH_PLATFORM_TOOLCHAIN=toolchain-arm_cortex-a7+neon-vfpv4_gcc-7.4.0_musl_eabi
   export PRPLMESH_PLATFORM_TOOLCHAIN_PREFIX=arm-openwrt-linux-muslgnueabi-
   export CMAKE_TOOLCHAIN_FILE=./tools/cmake/toolchain/openwrt.cmake
+  export PRPLMESH_WLAN1_IFACE=wlan1
+  export PRPLMESH_WLAN2_IFACE=wlan0
+  export PRPLMESH_BH_WIRE_IFACE=eth0
+  export PRPLMESH_BWL_TYPE=NL80211
   EOF
   ```
 - Clone prplmesh (don't forget to leave the openwrt folder after the step above)
@@ -135,9 +140,9 @@ Example:
 - Build prplMesh<br>
   _Note: remove the ./build folder when switching between different platforms_
   ```sh
-  source ~/external_toolchain.sh
-  cmake -Bbuild -DCMAKE_TOOLCHAIN_FILE="${CMAKE_TOOLCHAIN_FILE}" -H.
-  make -C build
+  source ~/prplmesh_build_vars.sh
+  rm -Rf ./build
+  cmake -Bbuild -DCMAKE_TOOLCHAIN_FILE="${CMAKE_TOOLCHAIN_FILE}" -H. && make -j8 -C build
   ```
 # Deploy to the device
 
@@ -152,29 +157,8 @@ Deploying using the script (run it in prplMesh repo folder):
 $PRPLMESH_PLATFORM_BASE_DIR/package_owrt.sh root@192.168.1.1
 ```
 # Run it on the device
-## Configure prplmesh agent
-The configuration files are located under ```/opt/prplmesh/config``` folder.
-For Gl.Inet B1300 you need to modify the following settings in the ```/opt/prplmesh/config/beerocks_agent.conf```:
-```
-...
-[backhaul]
-backhaul_preferred_bssid=
-backhaul_wire_iface_type=ETHERNET
-<<< backhaul_wire_iface=eth1
->>> backhaul_wire_iface=eth0
-...
-[agent1]
-radio_identifier=00:00:00:00:00:02
-hostap_iface_type=WIFI_INTEL
-<<< hostap_iface=wlan2
->>> hostap_iface=wlan1
-hostap_ant_gain=0
-sta_iface=#wlan3
-enable_repeater_mode=0
-...
-```
 ## Start the prplmesh services on a router device
-The command below stars both EasyMesh agent and controller
+The command below starts both EasyMesh agent and controller
 ```sh
 /opt/prplmesh/scripts/prplmesh_utils.sh start
 ```
@@ -187,7 +171,22 @@ On a repeater/extender, only the agent should be started
 ```sh
 /opt/prplmesh/scripts/prplmesh_utils.sh status
 ```
-It should say "... agent operational". If it doesn't, check if your wireless interfaces are up (either through the `luci` web interface, or with its command-line counterpart `uci`). Examine the logs that are located under `/tmp/beerocks/logs`.
+It should say "... agent operational". 
+```
+root@MINIM:/# /opt/prplmesh/scripts/prplmesh_utils.sh status
+/opt/prplmesh/scripts/prplmesh_utils.sh: status
+2427 /opt/prplmesh/bin/beerocks_agent
+2437 /opt/prplmesh/bin/beerocks_agent
+2439 /opt/prplmesh/bin/beerocks_agent
+2449 /opt/prplmesh/bin/beerocks_monitor
+2450 /opt/prplmesh/bin/beerocks_monitor
+2425 /opt/prplmesh/bin/ieee1905_transport
+2424 /opt/prplmesh/bin/local_bus
+OK Main agent operational
+OK wlan0 radio agent operational
+OK wlan1 radio agent operational
+```
+If it doesn't, check if your wireless interfaces are up (either through the `luci` web interface, or with its command-line counterpart `uci`). Examine the logs that are located under `/tmp/beerocks/logs`.
 
 # CLI
 You can use CLI to examine the state and control prplmesh operation. Start the CLI by running:
@@ -196,7 +195,47 @@ You can use CLI to examine the state and control prplmesh operation. Start the C
 ```
 Once the CLI session is started, you can check the content of the connection map by issuing `bml_conn_map` command.
 When the agent is started up on a repeater, it should show up in the connection map.
-You can also try to check if connecting a client works by connecting a device to the advertised SSID, then checking that it shows up in the connection map.
+You can also try to check if connecting a client works by connecting a device to the advertised SSID, then checking that it shows up in the connection map.<br>
+Example for a controller and an agent (no clients):
+```
+root@MINIM-GW:~# /opt/prplmesh/bin/beerocks_cli
+Welcome to BeeRocks CLI 1.4.0 Build date 2019-12-14 23:11:52
+Enter 'help' for help, 'exit' to exit
+bml_connect: return value is: BML_RET_OK, Success status
+Connected to BeeRocks BML CLI.
+onboard_status = 0
+Connected to BeeRocks Master CLI.
+>>bml_conn_map
+bml_nw_map_query: return value is: BML_RET_OK, Success status
+>>
+GW_BRIDGE: name: GW_MASTER, mac: 00:00:0c:0d:0e:00, ipv4: 192.168.1.1
+    ETHERNET: mac: 00:00:0c:0d:0e:01
+        IRE_BACKHAUL: mac: e4:95:6e:45:16:56, ch: 0, bw: 160H
+            IRE_BRIDGE: name: IRE_04:f0, mac: 00:01:02:03:04:f0, ipv4: 192.168.1.188
+                ETHERNET: mac: 00:01:02:03:04:f1
+                RADIO: wlan1 mac: 00:01:02:03:04:05, ch: 149, bw: 80L, freq: 5745MHz
+                    fVAP[0]: wlan1.0 bssid: 00:01:02:03:04:05, ssid: den-test-5
+                RADIO: wlan0 mac: 00:11:12:13:14:15, ch: 6, bw: 40L, freq: 2437MHz
+                    fVAP[0]: wlan0.0 bssid: 00:11:12:13:14:15, ssid: den-test-2.4
+    RADIO: wlan0 mac: 00:95:6e:45:14:fc, ch: 11, bw: 40L, freq: 2462MHz
+        fVAP[0]: wlan0.0 bssid: 00:95:6e:45:14:fc, ssid: den-test-2.4
+    RADIO: wlan1 mac: 00:95:6e:45:14:fd, ch: 36, bw: 80L, freq: 5180MHz
+        fVAP[0]: wlan1.0 bssid: 00:95:6e:45:14:fd, ssid: den-test-5
+
+>>bml_nw_map_query
+bml_nw_map_query: return value is: BML_RET_OK, Success status
+>>Name: GW_MASTER, Type: GW (1), State: Connected (2), MAC: 00:00:0c:0d:0e:00, IP: 192.168.1.1, Backhaul: 00:00:00:00:00:00
+  Radio[0]: Interface: wlan0, Vendor: Intel, Channel: 11, Bandwidth: 40, CAC Completed: 1, AP Active: true, Driver Version: nl80211
+    VAP[0]: BSSID: 00:95:6e:45:14:fc, SSID: den-test-2.4
+  Radio[1]: Interface: wlan1, Vendor: Intel, Channel: 36, Bandwidth: 80, CAC Completed: 1, AP Active: true, Driver Version: nl80211
+    VAP[0]: BSSID: 00:95:6e:45:14:fd, SSID: den-test-5
+
+Name: IRE_04:f0, Type: IRE (2), State: Connected (2), MAC: 00:01:02:03:04:f0, IP: 192.168.1.188, Backhaul: e4:95:6e:45:16:56
+  Radio[0]: Interface: wlan1, Vendor: Intel, Channel: 149, Bandwidth: 80, CAC Completed: 1, AP Active: true, Driver Version: nl80211
+    VAP[0]: BSSID: 00:01:02:03:04:05, SSID: den-test-5
+  Radio[1]: Interface: wlan0, Vendor: Intel, Channel: 6, Bandwidth: 40, CAC Completed: 1, AP Active: true, Driver Version: nl80211
+    VAP[0]: BSSID: 00:11:12:13:14:15, SSID: den-test-2.4
+```
 
 # Caveats
 - Autoconfiguration doesn't work yet. Therefore, you should preconfigure the device with the required APs, and make sure the gateway and repeaters all have the same configuration.
