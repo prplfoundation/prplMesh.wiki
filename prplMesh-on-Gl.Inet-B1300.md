@@ -126,10 +126,6 @@ Example:
   export PRPLMESH_PLATFORM_TOOLCHAIN=toolchain-arm_cortex-a7+neon-vfpv4_gcc-7.4.0_musl_eabi
   export PRPLMESH_PLATFORM_TOOLCHAIN_PREFIX=arm-openwrt-linux-muslgnueabi-
   export CMAKE_TOOLCHAIN_FILE=./tools/cmake/toolchain/openwrt.cmake
-  export PRPLMESH_WLAN1_IFACE=wlan1
-  export PRPLMESH_WLAN2_IFACE=wlan0
-  export PRPLMESH_BH_WIRE_IFACE=eth0
-  export PRPLMESH_BWL_TYPE=NL80211
   EOF
   ```
 - Clone prplmesh (don't forget to leave the openwrt folder after the step above)
@@ -142,7 +138,7 @@ Example:
   ```sh
   source ~/prplmesh_build_vars.sh
   rm -Rf ./build
-  cmake -Bbuild -DCMAKE_TOOLCHAIN_FILE="${CMAKE_TOOLCHAIN_FILE}" -H. && make -j8 -C build
+  cmake -Bbuild -DBEEROCKS_BH_WIRE_IFACE="eth0" -DCMAKE_TOOLCHAIN_FILE="${CMAKE_TOOLCHAIN_FILE}" -H. && make -j8 -C build
   ```
 # Deploy to the device
 
