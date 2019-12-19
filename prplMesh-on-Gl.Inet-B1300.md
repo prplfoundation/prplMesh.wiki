@@ -130,7 +130,7 @@ Example:
   ```
 - Clone prplmesh (don't forget to leave the openwrt folder after the step above)
   ```sh
-  git clone https://github.com/prplfoundation/prplMesh.git --branch dev/owrt-build-tweaks
+  git clone https://github.com/prplfoundation/prplMesh.git
   cd prplMesh
   ```
 - Build prplMesh<br>
