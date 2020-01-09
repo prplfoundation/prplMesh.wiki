@@ -1,0 +1,46 @@
+Arnout:
+Arch meeting: nothing useful, sniffer is a problem
+
+Denis:
+RX-40 up and running
+Wireless config generated on the device
+Disabled setting of the radio is missing
+
+Frederik:
+Issue #30 (change from BPF filter to bind() on socket) is currently a no-go
+Requires ebtables rules to prevent the packets being routed to the bridge interface instead of the sub-interfaces.
+Ebtables is not currently present on any version of openWRT -> requires re-implementation with netlink or new dependency in openwrt + rdkb?
+
+Tomer:
+Wiki of the forks - rax40 makefile change that's important for all (change in prplWrt), upgraded on latest master
+git clone prplmesh fork of prplwrt -> latest and greatest
+Turis Omnia: to check if it breaks, there was an issue there
+    -> John to fix?
+    -> Can only build for intel platform
+
+mario:
+discovery response?
+???
+move to installing RAX40 in MaxLinear
+
+Moran:
+Run prplmesh on rdkb -> works very good, incl syslog
+Pushing some changes to prplmesh
+
+Raphael:
+Run certification tests again with dummy
+Almost all tests failed -> hangs at channel selection request
+Compile latest master since issue fixed in meantime -> most things succeed, some tests fail
+5.4.2 -> channel selection request?
+Action point: add timeout to tests
+
+Tomer:
+Reviewing the DCS review requests -> everything can be put under review?
+    Dynamic Channel Selection done? No, but maybe split it can be split up
+Finished upgrading RAX40
+IWL wait should be updated -> later
+441 fails in M2 -> debugging
+
+Yuriy
+investigate Platform manager
+

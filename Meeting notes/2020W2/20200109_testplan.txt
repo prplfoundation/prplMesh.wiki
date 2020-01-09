@@ -1,0 +1,16 @@
+
+
+Keep separate certification and non-certification test setups
+Get funding to buy 3 different certified controller devices from R2 test bed, which we will use now to have 3 parallel runtime tests.
+So 4 setups in total: 1 certification and 3 devices
+Split test-flows.sh into agent, controller and algorithm tests
+Reuse agent test-flows.sh also for running on target
+Implement each agent test in dummy mode. Dummy mode test runs against prplMesh controller, not a golden unit.
+When it passes the certification test, implement the corresponding agent test in the CI setup
+non-certification tests are minimal tests only, so no dev_reset_default and re-onboarding after each test, not all different cases (5GH/5GL/...) are tested
+Add wiki page of how to trigger a certification test in gitlab. A full web interface where you can interactively select a test would be nice, but not worth the effort.
+Nightly certification tests run controller tests only for the time being. As soon as an agent test passes, it is added to the nightly tests.
+Separate job for agent certification tests and controller certification tests
+non-certification tests will be agent tests only, not controller tests. But still first start in gateway mode at the start of the test as a sanity test, then restart prplmesh in repeater mode. Golden unit controller gets a dev_reset_default before this sanity test is started, but we don't wait for it to finish to save some time.
+Some agent tests require a client to be connected. We can use laptop wifi card for that. However, does it support 11k/v? 11v is less of an issue since it's controlled from wpa_supplicant. 11k however may require support from driver, so need to check if laptop supports it. If not, we skip these tests in non-certification mode, or we look for a USB dongle that does support 11k/v.
+For test requiring two agents, we can just use prplMesh as the second agent, and look for a cheap device to run it on, e.g. glinet.
