@@ -9,5 +9,7 @@ NOTE: DO NOT UPDATE THIS PAGE MANUALLY! Your changes would be overwritten.
 
 # Previous meetings
 
+[meetingnote_20200109_daily.txt](meetingnote_20200109_daily.txt)
+
 [Meetingnote_20200109_testplan.txt](Meetingnote_20200109_testplan.txt)
 
