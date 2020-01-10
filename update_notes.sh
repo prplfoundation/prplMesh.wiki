@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DIR=$(dirname "$0")
-OUTFILE=${DIR}/notes.md
+OUTFILE=${DIR}/Meeting_Notes.md
 #REALDIR=`cd "${DIR}"; pwd`
 
 cat >"${OUTFILE}" <<END
