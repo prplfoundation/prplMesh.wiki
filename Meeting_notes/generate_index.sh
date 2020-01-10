@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DIR=$(dirname "$0")
-OUTFILE=${DIR}/index.md
+OUTFILE=${DIR}/notes.md
 #REALDIR=`cd "${DIR}"; pwd`
 
 cat >"${OUTFILE}" <<END
