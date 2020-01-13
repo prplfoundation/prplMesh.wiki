@@ -31,4 +31,4 @@
 
 [[Code Size analysis]]
 
-[Meeting notes](https://github.com/prplfoundation/prplMesh/wiki/notes)
+[Meeting notes](https://github.com/prplfoundation/prplMesh/wiki/Meeting_Notes)
