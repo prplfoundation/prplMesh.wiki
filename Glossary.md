@@ -6,8 +6,8 @@ In particular, this glossary is adapted from the Wi-Fi Easymesh certification te
 <dl>
 <dt>CAPI</dt><dd>Wi-Fi Test Suite Control API</dd>
 <dt>DUT</dt><dd>device under test</dd>
-<dt>MCUT</dt><dd>Multi-AP Controller Under TestController</dd>
-<dt>MAUT</dt><dd>Multi-AP Agent Under TestAgent</dd>
+<dt>MCUT</dt><dd>Multi-AP Controller Under Test (**Controller**)</dd>
+<dt>MAUT</dt><dd>Multi-AP Agent Under Test (**Agent**)</dd>
 <dt>CTT</dt><dd>Certification Test Tools?Test bed equipment. </dd>
 <dt>ALID</dt><dd>Abstraction layer ID</dd>
 <dt>BSN</dt><dd>Backhaul sniffer (BSNe: ethernet BSN, BSNw: wireless BSN)</dd>
