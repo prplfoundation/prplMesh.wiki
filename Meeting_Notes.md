@@ -11,5 +11,7 @@ NOTE: DO NOT UPDATE THIS PAGE MANUALLY! Your changes would be overwritten.
 
 [meetingnote_20200109_daily.txt](meetingnote_20200109_daily.txt)
 
+[meetingnote_20200115_arch.md](meetingnote_20200115_arch.md)
+
 [Meetingnote_20200109_testplan.txt](Meetingnote_20200109_testplan.txt)
 
