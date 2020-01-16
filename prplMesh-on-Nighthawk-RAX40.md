@@ -38,104 +38,37 @@ export CMAKE_TOOLCHAIN_FILE=</path/to/prplMesh>/tools/cmake/toolchain/openwrt.cm
 
 ```bash
 source ~/external_toolchain.sh
-./tools/maptools.py build map -f CMAKE_BUILD_TYPE=Debug BUILD_TESTS=ON -G Ninja
+./tools/maptools.py build map -f CMAKE_BUILD_TYPE=Debug BUILD_TESTS=ON BWL_TYPE=DWPAL -G Ninja
 ```
-4. Deploy
+4. Deploy - see https://github.com/prplfoundation/prplMesh/pull/676
 
-Create file `deploy.sh`:
+After deployment, on target, restart prplMesh:
 
 ```bash
-#!/bin/sh
-###############################################################
-# SPDX-License-Identifier: BSD-2-Clause-Patent
-# Copyright (c) 2019 Tomer Eliyahu (Intel)
-# This code is subject to the terms of the BSD+Patent license.
-# See LICENSE file for more details.
-###############################################################
-
-dbg() {
-    [ "$VERBOSE" = "true" ] && echo "$@"
-}
-
-err() {
-    printf '\033[1;31m'"$@\n"'\033[0m'
-}
-
-success() {
-    printf '\033[1;32m'"$@\n"'\033[0m'
-}
-
-run() {
-    dbg "$*"
-    "$@" || exit $?
-}
-
-
-usage() {
-    echo "usage: $(basename $0) [-hvsmdCD]"
-}
-
-main() {
-    OPTS=`getopt -o 'hvdb:i:' --long verbose,help,deploy,build-dir:target-ip: -n 'parse-options' -- "$@"`
-
-    if [ $? != 0 ] ; then err "Failed parsing options." >&2 ; usage; exit 1 ; fi
-
-    eval set -- "$OPTS"
-
-    while true; do
-        case "$1" in
-            -v | --verbose)       VERBOSE=true; shift ;;
-            -h | --help)          usage; exit 0; shift ;;
-            -d | --deploy)        DEPLOY=true; shift ;;
-            -b | --build-dir)     BUILD_DIR="$2"; shift; shift ;;
-            -i | --target-ip)     TARGET_IP="$2"; shift; shift ;;
-            -- ) shift; break ;;
-            * ) err "unsupported argument $1"; usage; exit 1 ;;
-        esac
-    done
-
-    echo "Start"
-    tmpdir=$(mktemp -d)
-    mkdir -p ${tmpdir}/opt/prplmesh
-    mkdir -p ${tmpdir}/usr
-
-    cp -r ${BUILD_DIR}/out/* ${tmpdir}/opt/prplmesh
-    mv ${tmpdir}/opt/prplmesh/lib ${tmpdir}/usr
-
-    dbg "create prplmesh.tar.gz..."
-    tar czvf ${BUILD_DIR}/prplmesh.tar.gz -C ${tmpdir}/ .
-    rm -rf ${tmpdir}
-
-    [ "$DEPLOY" = "true" ] && {
-        echo "scp to target"
-        scp -oUserKnownHostsFile=/dev/null -oStrictHostKeyChecking=no ${BUILD_DIR}/prplmesh.tar.gz root@192.168.1.1:/tmp/
-
-        echo "untar prplmesh in target"
-        ssh -oUserKnownHostsFile=/dev/null -oStrictHostKeyChecking=no root@192.168.1.1 'tar -xzvf /tmp/prplmesh.tar.gz -C /'
-
-        echo "Deploy prplmesh completed, on target run /etc/init.d/prplmesh.sh restart for changes to take effect."
-    }
-
-    echo "Done"
-}
-
-VERBOSE=false
-BUILD_DIR="build"
-TARGET_IP="192.168.1.1"
-DEPLOY=false
-
-main $@
+/etc/init.d/prplmesh restart
 ```
 
-Deploy to target:
+# Set up certification mode for agent
+
+Running prplmesh agent in certification mode requires setting up the bridge to the ip address defined in the AllInitConfig.txt in the UCC laptop, adding eth1 to the bridge by default (for ethernet backhaul), and changing default values in the prplMesh UCI DB so it will start as Multi-AP agent in WDS-Repeater mode.
+
+## Prerequisites (one time per setup unless reflashing uboot)
+
+* update ipaddr in uboot to the testbed AllInitConfig.txt setting.
+  For example, if the ip address is `192.168.250.141`:
+```bash
+setenv ipaddr 192.168.250.141
+setenv serverip 192.168.250.1
+saveenv
+reset
+```
+
+Note - tftp server, in this case, should be configured with ip address `192.168.250.1`. Make sure there is no other entity in the testbed with the same ip address.
+
+This will result in the `br-lan` ip address also set to 192.168.250.141 by default, and this will survive reboots and even firmware upgrade. The only way to change that is by changing uboot.
+
+## Setting agent certification mode (after firmware upgrade)
 
 ```bash
-./deploy.sh -d
+/etc/init.d/prplmesh repeater_mode
 ```
-
-On target, restart prplMesh:
-
-```bash
-/etc/init.d/prplmesh.sh restart
-```
-
