@@ -54,8 +54,9 @@ Running prplmesh agent in certification mode requires setting up the bridge to t
 
 ## Prerequisites (one time per setup unless reflashing uboot)
 
-* update ipaddr in uboot to the testbed AllInitConfig.txt setting.
-  For example, if the ip address is `192.168.250.141`:
+update ipaddr in uboot to the testbed AllInitConfig.txt setting.
+For example, if the ip address is `192.168.250.141`:
+
 ```bash
 setenv ipaddr 192.168.250.141
 setenv serverip 192.168.250.1
