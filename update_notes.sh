@@ -19,6 +19,7 @@ NOTE: DO NOT UPDATE THIS PAGE MANUALLY! Your changes would be overwritten.
 END
 
 for f in `find ${DIR} -iname "meetingnote_*" -type f`; do
+    f=${f%.md}
     echo "[$(basename "$f")]($(basename "$f"))"; echo; 
 done >> "${OUTFILE}"
 
