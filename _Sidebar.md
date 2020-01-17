@@ -16,6 +16,8 @@
 
 [prplMesh on the Gl.Inet B1300](https://github.com/prplfoundation/prplMesh/wiki/prplMesh-on-Gl.Inet-B1300)
 
+[Building and deploying ipks for OpenWrt targets](https://github.com/prplfoundation/prplMesh/wiki/OpenWrt-targets)
+
 [[Virtual certification testbed on Windows]]
 
 ## Documentation
