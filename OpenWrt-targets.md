@@ -7,10 +7,23 @@ You can build an ipk locally using for example the following command (replace ne
 tools/docker/builder/openwrt/build.sh -v -d netgear-rax40
 ```
 
-This will generate a prpkmesh*.ipk in your local directory.
+This will generate a prplmesh*.ipk in your local directory.
 
 Note that this command will first build the whole OpenWrt SDK, before building an ipk.
 In other words, expect a long build time the first time you run it for each target, or every time you need to update the SDK.
 
 On subsequent builds, Docker will use its cache and the build will be much faster (only the time it takes to cross-compile prplMesh + the overhead of using make + building the ipk).
 
+## Deploying an ipk
+
+The is a script in `tools/` that allows you to:
+- copy the ipk to the target
+- remove any existing prplMesh version
+- install the new one
+
+It can be invoked like this:
+```sh
+tools/deploy_ipk.sh <path_to_ipk>
+```
+
+Make sure you're not running another opkg command at the same time.
