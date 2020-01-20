@@ -2,7 +2,7 @@
 
 Follow this wiki to build prplWrt with prplMesh which is enabled by default and started automatically:
 
-[Build prplWrt for RAX40 (Nighthawk)](https://git.prpl.dev/prplwrt/prplwrt/wikis/home)
+[Build prplWrt for RAX40 (Nighthawk)](https://git.prpl.dev/prplmesh/prplwrt/-/wikis/home)
 
 # Flash
 
