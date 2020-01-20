@@ -1,5 +1,13 @@
 # Building for any OpenWrt target
 
+## Built ipk
+
+The CI currently builds ipks that can be directly deployed to the targets.
+To get them, go to the [pipelines page](https://gitlab.com/prpl-foundation/prplMesh/pipelines?scope=branches&page=1), then click on the latest pipelines for the `master` branch. From there, you can choose the job that corresponds to your target.
+
+On the jobs page, you can use the "browse" button on the left to browse the artifacts and find the ipk.
+
+
 ## Building an ipk locally using docker
 
 You can build an ipk locally using for example the following command (replace netgear-rax40 by the target you want to build for) :
