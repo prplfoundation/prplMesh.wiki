@@ -36,6 +36,7 @@ In particular, this glossary is adapted from the Wi-Fi Easymesh certification te
 <dt>BCL</dt><dd>Beerocks Common Library: Project standard library covering logging, network/socket operations, threads, strings and some more os abstractions.</dd>
 <dt>BTL</dt><dd>Beerocks Transport Library: Builds on top of BCL to provide easier threaded socket-based communication between processes and devices.</dd>
 <dt>BWL</dt><dd>Beerocks Wireless Library: Abstracts 80211 internals and dealing with WiFi chipsets</dd>
+<dt>Klocwork (KW)</dt><dd>A static code analysis tool used for checking the source code</dd>
 <dt>TLVF</dt><dd>TLV Factory: Common code for formatting messages as TLVs (Type-Length-Value tuples typically used with the IEEE1905 protocol)</dd>
 <dt>ZMQ</dt><dd>a.k.a. ZeroMQ, a message queueing library</dd>
 </dl>
