@@ -2,11 +2,12 @@
 
 ## What kind of tests do I need to run?
 
-There are currently 4 types of tests run in CI:
+There are currently 5 types of tests run in CI:
 - `run-tests`, which runs the `tools/docker/tests_flows.sh` script.
 - `test-on-<target>`, which currently only checks that prplMesh can run as a single controller + agent on each target.
 - `clang-format` (although it's done in the build stage), to make sure that the formatting of the C/C++ files is correct.
 - `tlvf_test`, tlvf-related tests.
+- certification tests.
 
  If you want to make a pull request, you have to make sure all CI tests pass.
 
@@ -33,6 +34,20 @@ tools/docker/clang-format.sh
 ### tlvf-test
 
 After building, run `build/install/bin/tests/tlvf_test`.
+
+### certification tests
+
+To run the certification tests, you have to provide the tests you want to run through the TESTS_TO_RUN variable.
+
+You can use Gitlab's web UI to set the variable value for running the tests once per pipeline (due to a Gitlab bug, retrying a manual test doesn't keep the variable values (see [this issue](https://gitlab.com/gitlab-org/gitlab/issues/31367)).
+
+The easiest way to run tests a couple of time however is to edit `.gitlab-ci.yml` and to add the `TESTS_TO_RUN` variable.
+
+You can also remove the `when: manual` line of the `manual-certification-tests` job if you want the test to be triggered automatically.
+
+`TESTS_TO_RUN` can either be a space-separated list of tests to run, or a path to a file containing the (newline-separated) tests to run.
+
+If you want to run all the controller/agent tests, a list with all the corresponding tests is in `tools/docker/tests/certification/`.
 
 ## CI
 
