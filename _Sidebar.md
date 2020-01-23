@@ -20,6 +20,10 @@
 
 [[Virtual certification testbed on Windows]]
 
+### Testing
+
+[Testing in CI](https://github.com/prplfoundation/prplMesh/wiki/Testing-in-CI)
+
 ## Documentation
 [[prplMesh Architecture]]
 
