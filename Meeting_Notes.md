@@ -15,3 +15,5 @@ NOTE: DO NOT UPDATE THIS PAGE MANUALLY! Your changes would be overwritten.
 
 [Meetingnote_20200109_testplan.txt](Meetingnote_20200109_testplan.txt)
 
+[meetingnote_20200122_arch](meetingnote_20200122_arch)
+
