@@ -1,6 +1,24 @@
 This page gives a high-level overview of the prplMesh development status.
 
-A [shorter-term sprint planning](https://trello.com/b/LYqZPvqT/prplmesh-agile-board) is kept on an agile board.
+A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/projects/1) is kept on an agile board.
+
+Individual contributors:
+[adam1985d](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aadam1985d)
+[arnout](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aarnout)
+[coralmalachi](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Acoralmalachi)
+[dob71](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Adob71)
+[fvbogaert](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Afvbogaert)
+[galvien](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Agalvien)
+[itayx](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aitayx)
+[kantera800](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Akantera800)
+[lioramram](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Alioramram)
+[mariomaz](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amariomaz)
+[mila-sh](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amila-sh)
+[morantr](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amorantr)
+[rmelotte](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Armelotte)
+[tomereli](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Atomereli)
+[yuriymasechko](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ayuriymasechko)
+[unassigned](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=no%3Aassignee)
 
 # Table of Contents
 1. [Certifiable controller on Ubuntu NUC](#Certifiable-controller-on-Ubuntu-NUC)
