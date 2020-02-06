@@ -39,15 +39,20 @@ After building, run `build/install/bin/tests/tlvf_test`.
 
 To run the certification tests, you have to provide the tests you want to run through the TESTS_TO_RUN variable.
 
-You can use Gitlab's web UI to set the variable value for running the tests once per pipeline (due to a Gitlab bug, retrying a manual test doesn't keep the variable values (see [this issue](https://gitlab.com/gitlab-org/gitlab/issues/31367)).
+Go to Gitlab to [create a new pipeline](https://gitlab.com/prpl-foundation/prplMesh/pipelines/new).
 
-The easiest way to run tests a couple of time however is to edit `.gitlab-ci.yml` and to add the `TESTS_TO_RUN` variable.
+From there, you can specify the TESTS_TO_RUN variable:
+![Run a new pipeline with variables on Gitlab](https://raw.githubusercontent.com/wiki/prplfoundation/prplMesh/images/gitlab_pipeline_variables.png)
 
-You can also remove the `when: manual` line of the `manual-certification-tests` job if you want the test to be triggered automatically.
+Then click on "Run pipeline".
 
-`TESTS_TO_RUN` can either be a space-separated list of tests to run, or a path to a file containing the (newline-separated) tests to run.
+If you want to run all the controller/agent tests, you can set `TESTS_TO_RUN` to `tools/docker/tests/certification/`.
 
-If you want to run all the controller/agent tests, a list with all the corresponding tests is in `tools/docker/tests/certification/`.
+By default, the tests are run using the dummy BWL. If you want to run the test on another device, you have to specify it using an additional variable: `DEVICE_UNDER_TEST`.
+
+The currently supported values for `DEVICE_UNDER_TEST` are:
+- `prplmesh` (prplMesh with dummy BWL)
+- `netgear-rax40` (prplmesh with DWPAL BWL on rax40)
 
 ## CI
 
