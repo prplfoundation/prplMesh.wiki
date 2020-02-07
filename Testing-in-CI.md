@@ -2,10 +2,11 @@
 
 ## What kind of tests do I need to run?
 
-There are currently 5 types of tests run in CI:
+The following types of tests are currently run in CI:
 - `run-tests`, which runs the `tools/docker/tests_flows.sh` script.
 - `test-on-<target>`, which currently only checks that prplMesh can run as a single controller + agent on each target.
 - `clang-format` (although it's done in the build stage), to make sure that the formatting of the C/C++ files is correct.
+- `cppcheck`, also done in the build stage, checks the code for any C/C++ related issue.
 - `tlvf_test`, tlvf-related tests.
 - certification tests.
 
@@ -30,6 +31,19 @@ To make sure the clang-format version you use is compatible, run it inside docke
 ```
 tools/docker/clang-format.sh
 ```
+
+### cpp-check
+
+You can also run this job inside docker.
+
+To run on your current working tree, you can use the following command:
+```
+rootdir="$(git rev-parse --show-toplevel)" ; docker run --rm -it -w "$rootdir" -v "$rootdir:$rootdir"  prplfoundationinc/prplmesh-builder:alpine-3.11.3 "$rootdir"/tools/docker/static-analysis/cppcheck.sh -j$(nproc) .
+```
+
+The last argument (`.` in this example) specify which folder you want to run on (relative to the top-level directory).
+
+If you want to run on the common folder only for example, you can replace `.` with `common`.
 
 ### tlvf-test
 
