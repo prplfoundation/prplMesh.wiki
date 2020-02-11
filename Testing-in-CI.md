@@ -60,13 +60,24 @@ From there, you can specify the TESTS_TO_RUN variable:
 
 Then click on "Run pipeline".
 
-If you want to run all the controller/agent tests, you can set `TESTS_TO_RUN` to `tools/docker/tests/certification/`.
+- `TESTS_TO_RUN`
 
-By default, the tests are run using the dummy BWL. If you want to run the test on another device, you have to specify it using an additional variable: `DEVICE_UNDER_TEST`.
+  As its name suggests, this variable specifies which tests to run.
 
-The currently supported values for `DEVICE_UNDER_TEST` are:
-- `prplmesh` (prplMesh with dummy BWL)
-- `netgear-rax40` (prplmesh with DWPAL BWL on rax40)
+  It can either be a list of space-separated test names, or a path (relative to the top-level directory) containing a list of newline-separated test names.
+
+  For example if you want to run all the controller/agent tests, you can set `TESTS_TO_RUN` to `tests/certification/all_controller_tests.txt`, which contains a list with all the controller tests.
+
+  A complete list with all the test names is also available here: https://github.com/prplfoundation/prplMesh/wiki/List-of-certification-tests .
+
+- `DEVICE_UNDER_TEST`
+
+  By default, the tests are run using the dummy BWL on a Linux x86_64 device.
+  If you want to run the tests on another device, you have to specify it using an additional variable: `DEVICE_UNDER_TEST`.
+
+  The currently supported values for `DEVICE_UNDER_TEST` are:
+  - `prplmesh` (prplMesh with dummy BWL)
+  - `netgear-rax40` (prplmesh with DWPAL BWL on rax40)
 
 ## CI
 
