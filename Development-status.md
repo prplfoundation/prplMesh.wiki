@@ -11,6 +11,7 @@ Individual contributors:
 [Frederik](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Afvbogaert)
 [Gal](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Agalvien)
 [Itay](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aitayx)
+[Juan](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ajuanschroeder)
 [Lior](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Alioramram)
 [Mario](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amariomaz)
 [Mila](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amila-sh)
@@ -18,6 +19,7 @@ Individual contributors:
 [Raphaël](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Armelotte)
 [Tomer](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Atomereli)
 [Yuriy](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ayuriymasechko)
+[Vitalii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Avitalii-komisarenko)
 [_unassigned_](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=no%3Aassignee)
 
 # Table of Contents
