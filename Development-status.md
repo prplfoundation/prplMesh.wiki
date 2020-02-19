@@ -8,6 +8,7 @@ Individual contributors:
 [Arnout](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aarnout)
 [Coral](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Acoralmalachi)
 [Denis](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Adob71)
+[Eduardo](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aedjaguilar)
 [Frederik](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Afvbogaert)
 [Gal](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Agalvien)
 [Itay](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aitayx)
