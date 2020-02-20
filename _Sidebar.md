@@ -4,6 +4,8 @@
 
 [[Getting started on Windows 10 (Hyper V)]]
 
+[[FAQ]]
+
 ### Building & running
 
 [Native build](https://github.com/prplfoundation/prplMesh/blob/master/README.md)
