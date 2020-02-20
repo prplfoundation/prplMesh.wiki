@@ -1,0 +1,58 @@
+
+G.hn backhaul date?
+
+
+MaxLinear priorities:
+* G.hn work
+* wired backhaul using G.hn --> basically done
+* prioritisation between wired and wireless links
+* correct link metrics for G.hn
+    * masquerades as an Ethernet link, but that's not correct
+    * changes over time -> not static
+* backhaul steering of wired vs wireless links
+* standard allows using another backhaul link?
+* Need to modify standard?
+    Standard allows controller to do steering, but only for wireless
+    Modify standard to also allow steering for wired links
+    Pretend that powerline link is a wired link --> probably not good enough, should be in the standard?
+    prplMesh as reference implementation
+
+=> Wired BH steering needed in controller
+    => Needs statistics (metrics) from powerline link (for wireless, beacon metrics are used)
+    
+
+End goal:
+    Demo setup to show to customers
+        Show off prplMesh
+    Tell them to use prplMesh because of advantages
+        And implicitly to buy MaxLinear chips
+    
+Tasks:
+    * discover what we need for proper steering with powerline BH
+    * Get link metrics from G.hn
+    * Figure out an algorithm to decide between links of different types, with different attributes (wireless vs eth vs powerline)
+        This also needs to average out fluctuations over time, because steering is slow
+    * Figure out how to switch backhaul links (BH link in bridge -> update bridge forwarding table)
+    * 
+
+On MaxLinear chip, 1905 agent is running
+    This can give information to the controller regarding link metrics and phy rate
+    Needs to be figured out during topology discovery
+
+Steps:̉
+    0. Topology discovery (needs to be started SOON):  
+        a. Topology discovery design/architecture
+        b. Present design at design review meeting
+        c. Implement topology discovery
+    1. Add link metrics for wired (paused for work on topology discovery to be completed)
+    2. Need wireless BH support (M2) [but we can hack around it for now, Agent only needs to be aware of wireless BH]
+        Verify that wireless BH is up
+        Get metrics for wireless BH (link metrics, we also have these for wired)
+    3. Controller: network optimisation algorithm should be running
+        Steering algorithm is part of this
+    4. Backhaul steering task (controller)
+    5. Backhaul steering on agent (needs refactoring ¿and extension to wired?)
+    6. Include non-multiAP 1905 agents in the network (test and make work if necessary)
+    7. Write tests for network optimisation algorithm (auto and manual)
+    8. ???
+    9. Profit!

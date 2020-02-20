@@ -11,9 +11,17 @@ NOTE: DO NOT UPDATE THIS PAGE MANUALLY! Your changes would be overwritten.
 
 [meetingnote_20200109_daily.txt](meetingnote_20200109_daily.txt)
 
-[meetingnote_20200115_arch](meetingnote_20200115_arch)
-
 [Meetingnote_20200109_testplan.txt](Meetingnote_20200109_testplan.txt)
 
+[meetingnote_20200115_arch](meetingnote_20200115_arch)
+
 [meetingnote_20200122_arch](meetingnote_20200122_arch)
+
+[meetingnote_20200210_scrum](meetingnote_20200210_scrum)
+
+[meetingnote_20200214_mario_maxlinear](meetingnote_20200214_mario_maxlinear)
+
+[meetingnote_20200219_denis_minim](meetingnote_20200219_denis_minim)
+
+[meetingnote_20200219_planning](meetingnote_20200219_planning)
 

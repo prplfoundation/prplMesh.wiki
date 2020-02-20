@@ -1,0 +1,35 @@
+
+
+
+Denis & Minim
+-------------
+
+Minim: small company, goal: provide solution for ISPs with a cloud manager platform with an agent on devices where the agent and the cloud service work together to control devices and provide security and make wifi better
+    A good mesh solution is key
+    * reliable
+    * self-organized
+    * can steer clients
+    prplmesh: only solution for Minim
+
+Main selling points: remote management of mesh solution
+
+Uses 11s for gl.inet
+
+Features from prplMesh that are required:
+* Setting up the guest network
+* Guest network isolation
+* Productization; problems with easymesh agent MAC address stuff (not unique)
+    base mac for eth also used for wifi?
+* Granular access control for individual clients
+    * Isolate client based on MAC address and prevent them from accessing other clients
+* Configuration: WMM (multimedia extensions) enable/disable, priorities for different clients or BSS
+
+Planning
+--------
+The faster, the better
+
+
+
+
+
+

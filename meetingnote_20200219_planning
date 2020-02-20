@@ -1,0 +1,35 @@
+
+
+Planning meeting
+----------------
+
+UTAF -- most of the tasks done (from our team)
+
+Tomer, Coral, Gal going back to prplmesh
+
+Coral: client capability (4.6.2) (w. Mario)
+    Getting the association frame is tricky, It's hard to get it
+    There is an error code for if you can't get the frame
+    But the test requires us to actually have it (result code = 0)
+        Can we pretend?
+            "Frame body includes association frame"
+    Hostapd change -> Not for coral -> John Crispin?
+        Arnout to contact John
+
+    4.2.1 Ethernet onboarding
+
+Gal:
+    Pair programming with Mario
+    
+Lior:
+    4.12 Payload tests
+
+Tomer:
+    Coordinating PTK team
+    4.4.3
+
+Arnout: test flow refactoring
+    
+Vitalii:
+
+
