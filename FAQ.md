@@ -10,10 +10,15 @@ See the [[Glossary]] for more info.
 
 ## I want to port prplMesh to my own hardware. What should I take into account?
 
+TODO
 
-## How does prplMesh work internally?
+## What value does prplMesh add? Why should I use it?
 
+See [[prplMesh Architecture]]
 
+## How does it work?
+
+TODO: Add a basic explanation of different processes, logging etc
 
 # EasyMesh
 
