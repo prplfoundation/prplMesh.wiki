@@ -21,7 +21,7 @@ Install all dbg versions of the library dependencies to have the static ('.a') v
 Other static library dependencies that might be necessary when building: libnorm-dev libpgm-dev libsodium-dev
 
 
-### 1b) Cross compile dependencies (Econet)
+### 1b) Cross compile dependencies
 
 For the 'dummy'/linux implementation, the dependencies are: a) json-c b) zeromq c) openssl
 
@@ -31,10 +31,12 @@ git clone https://github.com/json-c/json-c.git
 
 git clone https://github.com/zeromq/libzmq.git
 
+Configuration example (Econet):
 
 ./configure --host=mipsel-linux-gnu --enable-shared=no --prefix=$INSTALL_FOLDER_LIBS
 
 make V=1 install (to install in INSTALL_FOLDER_LIBS)
+
 
 **[Econet]**: For c) I copied the openssl 1.0.1p from the SDK (already configured):
 
