@@ -6,6 +6,7 @@
 ### a) Folders
 
 INSTALL_FOLDER: /tmp/prpl as install folder. 
+
 INSTALL_FOLDER_LIBS: Where the compiled libraries where installed 
 
 ### b) Install toolchain
@@ -35,16 +36,21 @@ git clone https://github.com/zeromq/libzmq.git
 
 make V=1 install (to install in INSTALL_FOLDER_LIBS)
 
-For c) I copied the openssl 1.0.1p from the SDK (already configured):
+**[Econet]**: For c) I copied the openssl 1.0.1p from the SDK (already configured):
 
 make INSTALL_PREFIX=$INSTALL_FOLDER_LIBS INSTALLTOP=$INSTALL_FOLDER_LIBS OPENSSLDIR=$INSTALL_FOLDER_LIBS  clean
 
 make INSTALL_PREFIX=$INSTALL_FOLDER_LIBS INSTALLTOP=$INSTALL_FOLDER_LIBS OPENSSLDIR=$INSTALL_FOLDER_LIBS install
 
+
 ## 2) Build prplmesh
+
 ### 2a) Build for Linux
+
 cmake -DBUILD_TESTS=ON -DCMAKE_BUILD_TYPE=Debug  -H. -B./build  -DCMAKE_VERBOSE_MAKEFILE=1 -DCMAKE_INSTALL_PREFIX=/tmp/prpl/   -DBUILD_FULL_STATIC=ON 
+
 make -C build/ -jmake -C build/ install
+
 
 ### 2b) Build for compiled dependencies
 
