@@ -8,7 +8,8 @@ INSTALL_FOLDER_LIBS: Where the compiled libraries where installed 
 b) Install toolchainSet the toolchain configuration in prplMesh
 
 ## 1) Dependencies
-### 1a) Install all dbg versions of the library dependencies to have the static ('.a') versions of the libraries. For 'dummy' linux target in Ubuntu this means:libzmq3-dev libjson-c-dev libssl-dev/libssl1.0-dev libreadline-dev
+### 1a) Install static library dependencies
+Install all dbg versions of the library dependencies to have the static ('.a') versions of the libraries. For 'dummy' linux target in Ubuntu this means:libzmq3-dev libjson-c-dev libssl-dev/libssl1.0-dev libreadline-dev
 Other static library dependencies that might be necessary when building: libnorm-dev libpgm-dev libsodium-dev
 
 ### 1b) Cross compile dependencies (Econet)For the 'dummy'/linux implementation, the dependencies are:a) json-cb) zeromqc) openssl
