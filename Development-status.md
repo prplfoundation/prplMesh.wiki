@@ -33,7 +33,9 @@ They are normally scheduled on a Monday, at 14:30 UTC.
 This time was chosen so that people on both sides of the Atlantic can join.
 The meeting uses [Zoom](https://zoom.us/), in the zoom room with zoom ID 552-074-716
 
-Last scrum meeting: 2020-02-24. [Click here for the presentation](https://docs.google.com/presentation/d/1cewI6Y6WXUL3YAkOQx5tQaGIdeSnIAAsAryC9hPXzGw/edit?usp=sharing)
+Last scrum meeting: 2020-02-24. 
+**[Click here for the presentation](https://docs.google.com/presentation/d/1cewI6Y6WXUL3YAkOQx5tQaGIdeSnIAAsAryC9hPXzGw/edit?usp=sharing)**
+
 Next scrum meeting: 2020-03-09
 
 # Details
