@@ -1,5 +1,8 @@
 This page gives a high-level overview of the prplMesh development status.
 
+# Development status
+
+## Agile board
 A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/projects/1) is kept on an agile board.
 
 Individual contributors:
@@ -23,7 +26,18 @@ Individual contributors:
 [Vitalii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Avitalii-komisarenko)
 [_unassigned_](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=no%3Aassignee)
 
-# Table of Contents
+## Scrum planning meeting
+
+Scrum meetings occur every 2 weeks and mark the start and end of a sprint.
+They are normally scheduled on a Monday, at 14:30 UTC. 
+This time was chosen so that people on both sides of the Atlantic can join.
+The meeting uses [Zoom](https://zoom.us/), in the zoom room with zoom ID 552-074-716
+
+Last scrum meeting: 2020-02-24. [Click here for the presentation](https://docs.google.com/presentation/d/1cewI6Y6WXUL3YAkOQx5tQaGIdeSnIAAsAryC9hPXzGw/edit?usp=sharing)
+Next scrum meeting: 2020-03-09
+
+# Details
+## Table of Contents
 1. [Certifiable controller on Ubuntu NUC](#Certifiable-controller-on-Ubuntu-NUC)
 2. [OpenWrt](#OpenWrt)
 3. [prplWrt](#prplWrt)
