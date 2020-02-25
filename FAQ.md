@@ -66,4 +66,3 @@ Take a look at [BeeRocks v1.4 Architecture](https://github.com/prplfoundation/pr
 ## Why do we have two implementations of the BPL subsystem (UCI and Linux)?
 
 UCI is not supported on Ubuntu.
-And ask 
