@@ -22,7 +22,8 @@ TODO: Add a basic explanation of different processes, logging etc
 
 ## Why are the auto-generated TLVs included in the git repository?
 
-It is more convenient to see the changes in the generated code. It is particularly useful if the generator code itself is changed.
+Since `tlvf.py` is not really readable, it makes it easier to review the changes in the generated code.
+It is particularly useful when the generator code itself is changed.
 
 # EasyMesh
 
