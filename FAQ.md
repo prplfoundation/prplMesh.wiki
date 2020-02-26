@@ -22,6 +22,8 @@ TODO: Add a basic explanation of different processes, logging etc
 
 ## Why are the auto-generated TLVs included in the git repository?
 
+It is more convenient to see the changes in the generated code. It is particularly useful if the generator code itself is changed.
+
 # EasyMesh
 
 ## What version of the EasyMesh specification does prplMesh support/target?
