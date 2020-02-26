@@ -1,0 +1,127 @@
+
+
+2020-02-26 planning meeting
+---------------------------
+
+Initial topics:
+* Developer hiring: developments and progress?
+* Documentation update: how to nudge people to Just Do It (tm)
+* Tasks for new developers
+* Task division for others
+* F2F meeting: Amrita
+* other issues
+
+
+Developer hiring: developments and progress?
+--------------------------------------------
+
+* Vitalii
+
+
+* Inango
+    2 experienced devs to start on Monday
+        still don't have names ... should be soon (TM)
+        1 month trial period agreed on
+        They will be paid for that month
+        
+        We still need some proof that they're really good -- names to cross-check, or 
+
+* Same trial period for devalore consultants (and Vitalii)?
+
+* No news on Devalore
+
+* possibly people from Essensium
+
+
+
+
+Documentation update: how to nudge people to Just Do It (tm)
+------------------------------------------------------------
+
+Gal, Vitalii, Coral should do updates
+
+tvlf readme refactoring : Lior
+
+FAQ: Add questions for different pages (links)
+
+Add porting guide: Econet people (eduardo) should contribute it
+    -> README file in source control
+
+README files vs wiki: Arnout and Tomer prefer README files, wiki can refer to them
+    Only advantage to wiki is that you don't need PRs for it
+    Maybe not really an advantage?
+
+
+Tasks for new developers
+------------------------
+
+
+* (#738 sub-issue) test flows on a device, with laptop
+    Once we have this, we can greatly increase stability
+
+* #775 Fixing operational status (test flows script greps the file for "operational" string)
+    Adding something to BML
+    Split: get operational status of radio agent, controller, etc
+    Network map with indication of when the last message from the component was?
+        More: also report when no longer operational
+    But this only works for gateway mode
+    For repeater: CAPI commands instead of cli
+
+    
+* Moving stuff from conf file to BPL
+
+* Improvements master PC script: #887
+
+
+Task division for others
+------------------------
+
+Lior: update tlvf and start working on 4.12
+Gal: implement 4.4.3 for dummy mode
+Coral: 4.6.2 and 4.6.3
+Tomer: 4.2.1, 4.4.3 real mode
+Raphael: Broadcom issue, full firmware flash, 4.8.1
+Mario:      netlink commands (no mnl)
+Vitalii:    Moving no-vendor-specific to ..., #832 [BUG] framework: logging may open two files
+Arnout:     test flows
+Mila:       running all of the agent tests, bringup of UTAF setup for development, bringup another RAX40 (+NUC) for test flows
+            
+Vitaly:     Single process manager (daemon) 
+
+Adam:       Implementing UTAF tests for DCS
+Itay:       Trying to get reviews for PRs (should be complete)
+            DCS (808, 817)
+Alex:       Steering mechanism, need to open a bunch of tasks, decisions need to be made
+            Update test flows for client steering!
+Moran:      Bug: when hostapd goes down, controller doesn't know because topology discovery doesn't fully work yet
+            Causes issue with steering since optimal path logic doesn't know about failure
+
+
+F2F meeting: Armita
+-------------------
+
+Amrita to plan the travel and send us the invoice?
+
+
+Other issues
+-------------
+
+* #626 build complete openwrt firmware
+    -> good task for Raphaël actually
+
+New bug with Broadcom is important -> Raphael/Arnout
+2 autoconfig messages sent, continues to next state as soon as it gets 1 response, but 2nd response in operational state triggers a problem
+
+WiFi issues, hostapd doesn't bring up the VAPs (RAX40)
+
+
+Plan for prplWRT rebase (new task : Arnout)
+    2-3 days
+    Then no longer blocked on WiFi issues -> we can open JIRA tickets on Intel
+    
+
+
+Add to wiki: how to bring up a test setup that includes one laptop (or whatever) and one rax40 (or other HW) which runs prplmesh as a repeater
+    Every new contributor should get themselves a RAX40 (and a linux machine, or run linux natively on dev laptop)
+
+

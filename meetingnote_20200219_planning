@@ -33,3 +33,4 @@ Arnout: test flow refactoring
 Vitalii:
 
 
+common: prplmesh_utils.sh: always stop controller and agent on stop()
