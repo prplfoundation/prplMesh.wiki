@@ -29,6 +29,10 @@ In particular, this glossary is adapted from the Wi-Fi Easymesh certification te
 <dt>Onboarding</dt><dd>The process of connecting a new Multi-AP agent to the Multi-AP controller (sometimes also called "pairing" in analogy of WPS pairing, but this can cause confusion)</dd>
 </dl>
 
+<dl>
+<dt>CMDU</dt><dd>Control Message Data Unit</dd>
+</dl>
+
 # Project-specific terminology
 
 <dl>
