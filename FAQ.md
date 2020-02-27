@@ -52,6 +52,9 @@ After that, we'll focus our attention on making the project EasyMesh R2 complian
 Since `tlvf.py` is not really readable (and not everyone is familiar with the .yaml file structure), it makes it easier to review the changes in the generated code.
 It is particularly useful when the generator code itself is changed.
 
+## Is it possible to add several TLVs of the same class into the same CMDU?
+Yes. Just be sure to parse the correct insanse of TLV when parsing CMDU.
+
 ## Is there only one controller in the easymesh network?
 
 Only one controller is allowed (MultiAP spec v1.0 section 4.1:
