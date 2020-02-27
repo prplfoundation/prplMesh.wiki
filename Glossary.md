@@ -31,6 +31,7 @@ In particular, this glossary is adapted from the Wi-Fi Easymesh certification te
 
 <dl>
 <dt>CMDU</dt><dd>Control Message Data Unit</dd>
+<dt>Radio</dt><dd>Each supported radio is represented by one or more wireless interfaces (in case of VAPs - Virtual APs).</dd>
 </dl>
 
 # Project-specific terminology
