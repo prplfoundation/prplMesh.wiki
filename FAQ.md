@@ -5,12 +5,14 @@
 "Beerocks" is the name of the project that eventually turned into the prplmesh project. 
 It was originally an Intel internal project before being open sourced under the new name.
 
-"BWL" and others stand for "Beerocks <something> Library", in this case "Beerocks Wireless Library".
+"BWL" and others stand for "Beerocks \<something\> Library", in this case "Beerocks Wireless Library".
 See the [[Glossary]] for more info.
 
 ## I want to port prplMesh to my own hardware. What should I take into account?
 
-TODO
+A porting guide is being developed, and should be available soon. Once it is, we will link to it here.
+
+In the mean time, you can get support for your porting efforts on slack, on channel `#prplmesh-dev`.
 
 ## What value does prplMesh add? Why should I use it?
 
