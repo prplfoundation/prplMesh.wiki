@@ -1,5 +1,15 @@
 # prplMesh
 
+## What value does prplMesh add? Why should I use it?
+
+See [[prplMesh Architecture]]
+
+## I want to port prplMesh to my own hardware. What should I take into account?
+
+A porting guide is being developed, and should be available soon. Once it is, we will link to it here.
+
+In the mean time, you can get support for your porting efforts on slack, on channel `#prplmesh-dev`.
+
 ## I want to get involved in your project! What should I do?
 
 Great! We're constantly looking for new contributors.
@@ -17,16 +27,6 @@ It was originally an Intel internal project before being open sourced under the 
 
 "BWL" and others stand for "Beerocks \<something\> Library", in this case "Beerocks Wireless Library".
 See the [[Glossary]] for more info.
-
-## I want to port prplMesh to my own hardware. What should I take into account?
-
-A porting guide is being developed, and should be available soon. Once it is, we will link to it here.
-
-In the mean time, you can get support for your porting efforts on slack, on channel `#prplmesh-dev`.
-
-## What value does prplMesh add? Why should I use it?
-
-See [[prplMesh Architecture]]
 
 ## How does it work?
 
