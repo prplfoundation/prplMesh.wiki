@@ -71,3 +71,9 @@ Take a look at [BeeRocks v1.4 Architecture](https://github.com/prplfoundation/pr
 ## Why do we have two implementations of the BPL subsystem (UCI and Linux)?
 
 UCI exists only in openWRT and is not supported on Ubuntu.
+
+## How agent is divided into subfolders?
+
+* monitor: there's a monitor for each Radio Agent, which is responsible for the wireless stations connected to this specific radio.
+* slave/backhaul_manager: TODO
+* slave/platform_manager: TODO
