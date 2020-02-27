@@ -1,5 +1,15 @@
 # prplMesh
 
+## I want to get involved in your project! What should I do?
+
+Great! We're constantly looking for new contributors.
+
+Please send an e-mail to frederik.vanbogaert AT essensium dot com, and give me your name and github user id. I'll make sure you get access to slack (for project discussion, technical questions and support), and we may even give you repository write access if you prove yourself.
+
+In the mean time though, all pull requests are welcome (if they provide a positive benefit to the project); don't hesitate to create them and share them with us.
+
+Be sure to read [our contribution guidelines](https://github.com/prplfoundation/prplMesh/blob/master/CONTRIBUTING.md) thoroughly. It outlines the processes for creating a PR, what rules need to be followed, and what to expect.
+
 ## I keep seeing the name "beerocks" everywhere. What does it mean? (Also, what do "BPL", "BWL", "BML" ... stand for?)
 
 "Beerocks" is the name of the project that eventually turned into the prplmesh project. 
