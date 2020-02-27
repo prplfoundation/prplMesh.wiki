@@ -32,11 +32,6 @@ See [[prplMesh Architecture]]
 
 TODO: Add a basic explanation of different processes, logging etc
 
-## Why are the auto-generated TLVs included in the git repository?
-
-Since `tlvf.py` is not really readable, it makes it easier to review the changes in the generated code.
-It is particularly useful when the generator code itself is changed.
-
 # EasyMesh
 
 ## What version of the EasyMesh specification does prplMesh support/target?
@@ -51,6 +46,11 @@ After that, we'll focus our attention on making the project EasyMesh R2 complian
 ## What extra features do you (plan to) support?
 
 # Technical
+
+## Why are the auto-generated TLVs included in the git repository?
+
+Since `tlvf.py` is not really readable (and not everyone is familiar with the .yaml file structure), it makes it easier to review the changes in the generated code.
+It is particularly useful when the generator code itself is changed.
 
 ## Is there only one controller in the easymesh network?
 
@@ -84,7 +84,7 @@ Take a look at [BeeRocks v1.4 Architecture](https://github.com/prplfoundation/pr
 
 UCI exists only in openWRT and is not supported on Ubuntu.
 
-## How agent is divided into subfolders?
+## How is the agent divided into subfolders?
 
 * monitor: there's a monitor for each Radio Agent, which is responsible for the wireless stations connected to this specific radio.
 * slave/backhaul_manager: TODO
