@@ -28,9 +28,9 @@ It was originally an Intel internal project before being open sourced under the 
 "BWL" and others stand for "Beerocks \<something\> Library", in this case "Beerocks Wireless Library".
 See the [[Glossary]] for more info.
 
-## How does it work?
+## I would like to have a high level understanding of the project components, what shall I do?
 
-TODO: Add a basic explanation of different processes, logging etc
+Take a look at [BeeRocks v1.4 Architecture](https://github.com/prplfoundation/prplMesh/blob/master/documentation/BeeRocks_v1_4_Architecture.pdf) and ask questions in the team chat.
 
 # EasyMesh
 
@@ -75,10 +75,6 @@ What is not supported now and will probably remain like that is running controll
 Yes, beerocks was there before EasyMesh, Actually the original beerocks architect helped define the standard.
 So, we called it master and slave. The slave process includes son slave for each radio, backhaul manager and platform manager.
 In the EasyMesh/MultiAP terminology, the master is the controller, the main slave including the backhaul manager and platform manager is the Agent, and the son slaves are the radio agents.
-
-## I would like to have a high level understanding of the project components, what shall I do?
-
-Take a look at [BeeRocks v1.4 Architecture](https://github.com/prplfoundation/prplMesh/blob/master/documentation/BeeRocks_v1_4_Architecture.pdf) and ask questions in the team chat.
 
 ## Why do we have two implementations of the BPL subsystem (UCI and Linux)?
 
