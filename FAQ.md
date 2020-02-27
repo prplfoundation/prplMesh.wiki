@@ -76,4 +76,4 @@ UCI exists only in openWRT and is not supported on Ubuntu.
 
 * monitor: there's a monitor for each Radio Agent, which is responsible for the wireless stations connected to this specific radio.
 * slave/backhaul_manager: TODO
-* slave/platform_manager: TODO
+* slave/platform_manager: platform specific services (e.g. Reading platform DB [UCI or other], monitoring DHCP leases etc.)
