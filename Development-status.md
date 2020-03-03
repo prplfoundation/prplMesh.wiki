@@ -8,6 +8,7 @@ A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/proj
 Individual contributors:
 [Adam](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aadam1985d)
 [Alex](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Akantera800)
+[Anton](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aabelog)
 [Arnout](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aarnout)
 [Coral](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Acoralmalachi)
 [Denis](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Adob71)
@@ -24,6 +25,7 @@ Individual contributors:
 [Tomer](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Atomereli)
 [Yuriy](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ayuriymasechko)
 [Vitalii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Avitalii-komisarenko)
+[Vlad](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3AVladyslavTupikin)
 [_unassigned_](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=no%3Aassignee)
 
 ## Scrum planning meeting
