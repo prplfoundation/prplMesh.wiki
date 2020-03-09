@@ -45,6 +45,14 @@ After that, we'll focus our attention on making the project EasyMesh R2 complian
 
 ## What extra features do you (plan to) support?
 
+## What are operating classes? I only know channels...
+
+In WiFi, you typically work with channels (e.g. channels 1-14 in 2.4GHz, channels 36-64 in 5GHz). However, EasyMesh works with operating classes and a channel number within the operating class.
+
+The operating classes are defined in an appendix of the 802.11 specification, and are used to cover different regulatory regions. Each operating class has specific constraints - on bandwidth, on tx power, regarding DFS, etc. Thus, an operating class + channel number summarizes the channel, the band, the bandwidth, the tx power constraint, the DFS limitation, etc.
+
+The tables in the 802.11 specification are pretty hard to read, so [we summarized them](https://docs.google.com/spreadsheets/d/1J2IYuGjFX_OQQpgb4OgsyDx73klAUk6qSmeB4acJ5us). In practice, the only operating classes used are 81-84 and 115-130. This means there is a one-to-one mapping between the operating class + channel that we support and the channel + bandwidth.
+
 # Technical
 
 ## Why are the auto-generated TLVs included in the git repository?
