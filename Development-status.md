@@ -31,14 +31,14 @@ Individual contributors:
 ## Scrum planning meeting
 
 Scrum meetings occur every 2 weeks and mark the start and end of a sprint.
-They are normally scheduled on a Monday, at 14:30 UTC. 
+They are normally scheduled on a Monday, at 14:30 UTC (EU winter time) or 15:30 UTC (EU summer time). 
 This time was chosen so that people on both sides of the Atlantic can join.
 The meeting uses [Zoom](https://zoom.us/), in the zoom room with zoom ID 552-074-716
 
-Last scrum meeting: 2020-02-24. 
-**[Click here for the presentation](https://docs.google.com/presentation/d/1cewI6Y6WXUL3YAkOQx5tQaGIdeSnIAAsAryC9hPXzGw/edit?usp=sharing)**
+Last scrum meeting: 2020-03-09 14:30 UTC 
+**[Click here for the presentation](https://docs.google.com/presentation/d/16Yq8_d0Q5svUFrMWWVoL3GRO5ijB8fI5s5AEiWgdCEo/edit?usp=sharing)**
 
-Next scrum meeting: 2020-03-09
+Next scrum meeting: 2020-03-23 14:30 UTC
 
 # Details
 ## Table of Contents
