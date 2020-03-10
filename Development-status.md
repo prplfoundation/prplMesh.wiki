@@ -31,7 +31,7 @@ Individual contributors:
 ## Scrum planning meeting
 
 Scrum meetings occur every 2 weeks and mark the start and end of a sprint.
-They are normally scheduled on a Monday, at 14:30 UTC (EU winter time) or 15:30 UTC (EU summer time). 
+They are normally scheduled on a Monday, at 14:30 UTC (EU winter time) or 13:30 UTC (EU summer time). 
 This time was chosen so that people on both sides of the Atlantic can join.
 The meeting uses [Zoom](https://zoom.us/), in the zoom room with zoom ID 552-074-716
 
