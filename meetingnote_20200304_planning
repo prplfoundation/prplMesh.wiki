@@ -1,0 +1,245 @@
+
+
+2020-02-26 planning meeting
+---------------------------
+
+Initial topics:
+* Developer hiring: developments and progress?
+* Documentation update: 
+* Tasks for new developers
+* Task division for others
+* F2F meeting: 
+* other issues
+
+
+Developer hiring: developments and progress?
+--------------------------------------------
+
+* Vitalii
+    Tomer: Could be better. Some PRs he created that went in the wrong direction, wants to refactor everything
+    He's trying and enthousiastic, but needs guidance
+    Pair programming/debugging? Maybe, but not really appropriate now
+    Just tell him to create issues before starting to write code
+
+
+* Anton (Inango)
+    Good attitude (enthousiastic)
+    Good learner
+    Task: connect two laptops -> test
+    Thinks outside of the box
+
+* Vlad (Inango)
+    Unknown. Doesn't communicate much
+    English is not the best
+    Good in CI --> knowledge sharing from Raphaël
+        Inango has access to a lab from Intel (RAX40, CougarRun, UGW, ...)
+        Run test flows for single device on RDKB and UGW (CougarRun and AxePoint)
+        They have access to the very latest UGW and RDKB
+
+* Devalore
+    20 years of experience (military field, amongst others)
+    enthousiatic (over?)
+    moved organization to git and new versions of C++
+    Involved in C++ consortium?
+    Not done a real technical interview yet (new to Devalore)
+    Talk to Nimrod about how to proceed
+
+
+Documentation update
+--------------------
+
+Gal, Vitalii, Coral should do updates
+    
+
+tvlf readme refactoring : Lior
+
+FAQ: Add questions for different pages (links)
+
+Add porting guide: Econet people (eduardo) should contribute it
+    -> README file in source control
+
+README files vs wiki: Arnout and Tomer prefer README files, wiki can refer to them
+    Only advantage to wiki is that you don't need PRs for it
+    Maybe not really an advantage?
+
+
+Tasks for Anton and Vlad
+----------------------------------
+
+
+* #893 (#738 sub-issue) test flows on a device, with laptop
+    Once we have this, we can greatly increase stability
+    
+    => Sub-issues should be created, and they should write the descriptions
+    => Issues are for design review
+
+* #775 Fixing operational status (test flows script greps the file for "operational" string)
+    Adding something to BML
+    Split: get operational status of radio agent, controller, etc
+    Network map with indication of when the last message from the component was?
+        More: also report when no longer operational
+    But this only works for gateway mode
+    For repeater: CAPI commands instead of cli
+
+    
+* Moving stuff from conf file to BPL
+
+* Improvements master PC script: #887
+
+
+Task for Devalore dev
+---------------------
+
+Port test flows to device
+
+
+
+Task division for others
+------------------------
+
+Last week:
+
+Lior: update tlvf and start working on 4.12
+Gal: implement 4.4.3 for dummy mode
+Coral: 4.6.2 and 4.6.3
+Tomer: 4.2.1, 4.4.3 real mode
+Raphael: Broadcom issue, full firmware flash, 4.8.1
+Mario:      netlink commands (no mnl)
+Vitalii:    Moving no-vendor-specific to ..., #832 [BUG] framework: logging may open two files
+Arnout:     test flows
+Mila:       running all of the agent tests, bringup of UTAF setup for development, bringup another RAX40 (+NUC) for test flows
+
+Vitaly:     Single process manager (daemon) 
+
+Adam:       Implementing UTAF tests for DCS
+Itay:       Trying to get reviews for PRs (should be complete)
+DCS (808, 817)
+Alex:       Steering mechanism, need to open a bunch of tasks, decisions need to be made
+Update test flows for client steering!
+Moran:      Bug: when hostapd goes down, controller doesn't know because topology discovery doesn't fully work yet
+Causes issue with steering since optimal path logic doesn't know about failure
+
+This week:
+
+Lior:       Holidays (upon return: update tlvf and pcap parsing support for test flows)
+Gal:        Test flow for 4.4.3, port and extend 4.4.3 test to python. On holiday starting Mar 8 - Mar 22
+Coral:      #888 [Patch 2/2] Feature/client capability response, 4.12 
+Tomer:      #899 fixes #345 (4.2.1 Eth onboarding), #360 (4.4.3)
+Raphael:    #886 #891 Auto-config bug preventing 4.8.1 completion, #626 #902 build full firmware in CI
+Mario:      #900 Standard nl80211 commands, #831 #910 collect link metrics (BPL)
+Vitalii:    #877 Move no vendor specific to UCI, #901 Autoconfig handshake, #909 bpl: cfg_get_prplmesh_param_int add default argument
+Arnout:     #896 test flows to python (#908 add TLV class)
+Mila:       Help port tests to python?
+
+Vitaly:     
+Adam:       
+Itay:       
+Alex:       
+Moran:      
+
+F2F meeting
+-----------
+
+Amrita not coming: joining remotely
+    -> Testbed overview, workshops in the morning to align with India time zone
+Organization:
+    Everyone to work 1 day next week on something they can present
+        presentation + demo
+        Tomer: prplMesh on UGW and RDK-B
+        Mila & Raphael: Certification testbed and CI
+        Lior: UTAF
+        Alex: Client steering, optimal path
+        Adam and Itay: DCS
+        Coral: Onboarding and Autoconfig
+        Arnout: test flows
+        Mario: Unit testing + link metrics
+
+
+
+Other issues
+-------------
+
+Add pcap parser support to test_flows.py
+    -> Arnout (add python package) + Lior (design+impl) + Gal (impl)
+
+
+WiFi issues, hostapd doesn't bring up the VAPs (RAX40)
+
+
+Plan for prplWRT rebase (new task : Arnout)
+    2-3 days
+    Then no longer blocked on WiFi issues -> we can open JIRA tickets on Intel
+    
+
+
+Add to wiki: how to bring up a test setup that includes one laptop (or whatever) and one rax40 (or other HW) which runs prplmesh as a repeater
+    Every new contributor should get themselves a RAX40 (and a linux machine, or run linux natively on dev laptop)
+
+    
+
+
+Vlad
+----
+New test function in test flows script
+Problem with one command
+
+send_CAPI_command ${GATEWAY} "dev_set_config,name,PrplMeshCTTDUT,program,map,backhaul,eth" 
+
+send that command to the repeater (repeater should do onboarding to the gateway)
+
+dockerfile for building prplWrt
+    share changes 
+    
+    
+Anton
+-----
+
+new setup using raspberry pi as agent, running agent natively and using the linux native controller
+
+fixing the documentation
+build.py scripts
+simulated 
+Short scripts in repository -> shell check?
+    It's on the TODO list
+    pep8 for python scripts
+    "good first issue"
+
+Alex
+----
+
+Opened a new task after optimizing the steering optimal path task
+code refactoring
+steering PR should be merged soon
+
+Issue: refactoring to be done in small session
+
+
+Moran
+-----
+
+Task about detecting iface goes down, more general
+using topology flow
+review (#906) -> Arnout, Mario?
+
+
+
+
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    

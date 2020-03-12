@@ -56,7 +56,7 @@ Tasks for new developers
 ------------------------
 
 
-* (#738 sub-issue) test flows on a device, with laptop
+* #893 (#738 sub-issue) test flows on a device, with laptop
     Once we have this, we can greatly increase stability
 
 * #775 Fixing operational status (test flows script greps the file for "operational" string)
@@ -125,3 +125,4 @@ Add to wiki: how to bring up a test setup that includes one laptop (or whatever)
     Every new contributor should get themselves a RAX40 (and a linux machine, or run linux natively on dev laptop)
 
 
+Boris Shehter <b.shehter@inango-systems.com>, Jonathan Masel <j.masel@inango-systems.com>, Anton Bilohai <a.bilohai@inango-systems.com>, Nicolai Merinov <n.merinov@inango-systems.com>, Vlad Tupikin <v.tupikin@inango-systems.com>

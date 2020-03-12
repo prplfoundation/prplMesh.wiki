@@ -1,0 +1,108 @@
+
+
+2020-03-11 planning meeting
+---------------------------
+
+Initial topics:
+* Developer hiring: developments and progress?
+    * Ran
+* Tasks for new developers
+* Task division for others
+* Flows overview (overflight?)
+* F2C meeting: 
+* other issues
+
+
+Developer hiring: developments and progress?
+--------------------------------------------
+
+* Ran (Devalore)
+    
+
+Ramp-up tasks for Ran
+---------------------
+
+Arnout: Give him any task, and Vitaly will make sure he gets the support he needs from Moran, Itay, Adam and himself
+
+Tomer: But first: start by playing with prplMesh: building, running tests, running on a device, ...
+
+4.8.3 flow could be a good ramp-up task for him
+
+
+Flow overview
+--------------
+
+PR#900 is a blocker for many of the flows!
+
+Ask Mario about dependencies between 4.7.*
+
+See which ones we can assign
+
+Create issues for remaining stuff
+
+
+
+
+Task division for others
+------------------------
+
+Last week:
+
+Lior: update tlvf and start working on 4.12
+Gal: implement 4.4.3 for dummy mode
+Coral: 4.6.2 and 4.6.3
+Tomer: 4.2.1, 4.4.3 real mode
+Raphael: Broadcom issue, full firmware flash, 4.8.1
+Mario:      netlink commands (no mnl)
+Vitalii:    Moving no-vendor-specific to ..., #832 [BUG] framework: logging may open two files
+Arnout:     test flows
+Mila:       running all of the agent tests, bringup of UTAF setup for development, bringup another RAX40 (+NUC) for test flows
+
+Vitaly:     Single process manager (daemon) 
+
+Adam:       Implementing UTAF tests for DCS
+Itay:       Trying to get reviews for PRs (should be complete)
+DCS (808, 817)
+Alex:       Steering mechanism, need to open a bunch of tasks, decisions need to be made
+Update test flows for client steering!
+Moran:      Bug: when hostapd goes down, controller doesn't know because topology discovery doesn't fully work yet
+Causes issue with steering since optimal path logic doesn't know about failure
+
+This week:
+
+Lior:       Holidays (upon return: update tlvf and pcap parsing support for test flows)
+Gal:        Test flow for 4.4.3, port and extend 4.4.3 test to python. On holiday starting Mar 8 - Mar 22
+Coral:      #888 [Patch 2/2] Feature/client capability response, 4.12 
+Tomer:      #899 fixes #345 (4.2.1 Eth onboarding), #360 (4.4.3)
+Raphael:    #886 #891 Auto-config bug preventing 4.8.1 completion, #626 #902 build full firmware in CI
+Mario:      #900 Standard nl80211 commands, #831 #910 collect link metrics (BPL)
+Vitalii:    #877 Move no vendor specific to UCI, #901 Autoconfig handshake, #909 bpl: cfg_get_prplmesh_param_int add default argument
+Arnout:     #896 test flows to python (#908 add TLV class)
+Mila:       Help port tests to python?
+
+Vitaly:     
+Adam:       
+Itay:       
+Alex:       
+Moran:      
+
+F2C meeting
+-----------
+
+
+
+
+Other issues
+-------------
+
+
+    
+
+
+    
+    
+    
+    
+    
+    
+    
