@@ -1,0 +1,54 @@
+Northbound API moet er zijn
+
+
+Interfacen met extra stack
+
+
+
+Extra interface laag boven BML
+
+
+
+David en Wouter spraken met Assia (Data collection van wireless)
+    - Unclear if they will/can get involved
+    
+
+
+Koen Muylkens (SoftAtHome) will open source PCB
+
+PCB
+
+Interface: ubus?
+Database contains everything
+HL API should expose it
+
+Next steps:
+- Initial design
+- Meeting with Koen M. regarding PCB, prplMesh integration in SAH stack
+- Next meeting: Same time next week? 11:00 CET 12:00 Israel
+- 
+
+SAH meeting (bonus)
+-----------
+
+SAH will opensource everything needed for gmap and nemo by the end of the month
+Data model access as client with ubus
+
+Tester voor pcb - ubus? Need to think about synergy with SAH
+
+rbus/dbus - ccsp
+
+rbus not yet released and no functions
+
+full feature set for ubus, but no function calls
+
+Ideal would be: DM interface to rdkb, to prplmesh
+    can read DM
+    CCSP layer
+
+RDK meeting
+    gmap
+
+prplmesh
+    write plugin
+    
