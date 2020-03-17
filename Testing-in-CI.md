@@ -100,7 +100,7 @@ curl --request POST --form token="$GITLAB_TRIGGER_TOKEN" --form ref="master" "ht
 
 Notes: 
 - don't forget to set $GITLAB_TRIGGER_TOKEN to your token value.
-- you can replace "master" with the branch or tag you cant to run for (commit hashes are not supported).
+- you can replace "master" with the branch or tag you want to run for (commit hashes are not supported).
 - `15674807` is prplMesh's project ID on Gitlab.com. 
 
 You can also specify variables.
