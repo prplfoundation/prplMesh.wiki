@@ -17,6 +17,7 @@ In particular, this glossary is adapted from the Wi-Fi Easymesh certification te
 <dt>HE</dt><dd>High Efficiency (802.11ax)</dd>
 <dt>HT</dt><dd>High Throughput (802.11n) [WiFi 4]</dd>
 <dt>VHT</dt><dd>Very High Throughput (802.11ac) [WiFi 5]</dd>
+<dt>VS</dt><dd>Vendor Specific (CMDU or TLV)</dd>
 <dt>PB</dt><dd>Push Button</dd>
 <dt>RUID</dt><dd>Radio Unique ID</dd>
 <dt>WTS</dt><dd>WiFi Test Suite</dd>
@@ -37,10 +38,12 @@ In particular, this glossary is adapted from the Wi-Fi Easymesh certification te
 # Project-specific terminology
 
 <dl>
+<dt>ACS</dt><dd>Automatic Channel Selection</dd>
 <dt>Beerocks</dt><dd>Original name for the prplMesh project (from when it was an Intel internal project)</dd>
 <dt>BCL</dt><dd>Beerocks Common Library: Project standard library covering logging, network/socket operations, threads, strings and some more os abstractions.</dd>
 <dt>BTL</dt><dd>Beerocks Transport Library: Builds on top of BCL to provide easier threaded socket-based communication between processes and devices.</dd>
 <dt>BWL</dt><dd>Beerocks Wireless Library: Abstracts 80211 internals and dealing with WiFi chipsets</dd>
+<dt>DCS</dt><dd>Dynamic Channel Selection: do channel selection during operation, not just at startup</dd>
 <dt>Klocwork (KW)</dt><dd>A static code analysis tool used for checking the source code</dd>
 <dt>TLVF</dt><dd>TLV Factory: Common code for formatting messages as TLVs (Type-Length-Value tuples typically used with the IEEE1905 protocol)</dd>
 <dt>ZMQ</dt><dd>a.k.a. ZeroMQ, a message queueing library</dd>
