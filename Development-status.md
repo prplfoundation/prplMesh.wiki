@@ -21,6 +21,7 @@ Individual contributors:
 [Mario](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amariomaz)
 [Mila](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amila-sh)
 [Moran](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amorantr)
+[Ran](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aranregev)
 [Raphaël](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Armelotte)
 [Tomer](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Atomereli)
 [Yuriy](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ayuriymasechko)
