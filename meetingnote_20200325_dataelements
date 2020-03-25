@@ -1,0 +1,50 @@
+
+
+Collection of data DWPAL
+
+Sending data to database
+
+Expose over interface over busses
+
+Multi-network configuration
+
+Poll for data or on demand?
+    Controller has always the latest data
+    You will get that if you poll
+    Or you can subscribe
+    
+    Data that is not gathered automatically
+        -> polled regularly by controller
+    Rx/Tx bytes in last 5 minutes?
+        -> Tomer: on demand
+            -> performance?
+        -> Comcast: regular intervals, please!
+        -> Normally part of DE Agent
+    DE Agent implements subscription
+    -> Sets interval on controller
+    -> polls data from controller
+    -> possibly a lot of data
+Controller mechanism for subscription
+    -> via local bus (pub/sub)
+    -> or extra component on local bus that listens to all communication?
+    -> one bus approach or keeping seperation between local and system bus?
+    
+    Just add BML APIs to start monitoring + events in BML?
+    Northbound interface with
+
+    Data elements needs same type of data as http, local gui, ...
+    So no reason to integrate it in controller
+    
+    Polling interval is tricky
+    Agents need to be configured with the polling interval, and send their data spontaneusly after the interval is up?
+    Controller polling agent is not as good, because it might result in inaccurate data
+    
+    
+    Every response is timestamped
+    
+bus-agnostic API is very interesting.
+Data Elements agent as a thin layer over BAAPI.
+
+Frederik to look at Northbound API, talk to USP guys + bus working group (BB forum)
+Tom/ActionTec to talk to OBE (Acia, ...)
+
