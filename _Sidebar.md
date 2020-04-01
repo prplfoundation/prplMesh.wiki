@@ -26,6 +26,8 @@
 
 [Testing in CI](https://github.com/prplfoundation/prplMesh/wiki/Testing-in-CI)
 
+[Optimal Path Testing](https://github.com/prplfoundation/prplMesh/wiki/Optimal-Path-Testing)
+
 ## Documentation
 [[prplMesh Architecture]]
 
