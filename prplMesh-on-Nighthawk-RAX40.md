@@ -71,7 +71,7 @@ This will result in the `br-lan` ip address also set to 192.168.250.141 by defau
 # Clean configuration
 
 After/Before flashing a new image - use the `firstboot` to remove old configurations.
-This is equivalent to `rm -rf /overlay` which is used on some of the platforms for that purpose.
+This is equivalent to `rm -rf /overlay` which is used on some of the other platforms for that purpose.
 
 ## Setting agent certification mode (after firmware upgrade)
 
