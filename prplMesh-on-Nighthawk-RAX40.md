@@ -68,6 +68,11 @@ Note - tftp server, in this case, should be configured with ip address `192.168.
 
 This will result in the `br-lan` ip address also set to 192.168.250.141 by default, and this will survive reboots and even firmware upgrade. The only way to change that is by changing uboot.
 
+# Clean configuration
+
+After/Before flashing a new image - use the `firstboot` to remove old configurations.
+This is equivalent to `rm -rf /overlay` which is used on some of the platforms for that purpose.
+
 ## Setting agent certification mode (after firmware upgrade)
 
 ```bash
