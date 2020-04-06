@@ -28,6 +28,8 @@
 
 [Optimal Path Testing](https://github.com/prplfoundation/prplMesh/wiki/Optimal-Path-Testing)
 
+[Setting up a new Gitlab Runner](https://github.com/prplfoundation/prplMesh/wiki/Setting-up-a-Gitlab-runner)
+
 ## Documentation
 [[prplMesh Architecture]]
 
