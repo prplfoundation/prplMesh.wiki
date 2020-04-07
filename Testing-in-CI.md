@@ -3,7 +3,7 @@
 ## What kind of tests do I need to run?
 
 The following types of tests are currently run in CI:
-- `run-tests`, which runs the `tools/docker/tests_flows.sh` script.
+- `run-tests`, which runs the `tests/tests_flows.py` script.
 - `test-on-<target>`, which currently only checks that prplMesh can run as a single controller + agent on each target.
 - `clang-format` (although it's done in the build stage), to make sure that the formatting of the C/C++ files is correct.
 - `cppcheck`, also done in the build stage, checks the code for any C/C++ related issue.
@@ -18,7 +18,11 @@ If you want to test your changes without waiting for the CI to test them for you
 
 ### run-tests
 
-Running `tools/docker/tests/test_flows.sh -v` is currently all you need to do to replicate what the CI does for this job.
+Running `tests/test_flows.py -v` is currently all you need to do to replicate what the CI does for this job.
+
+When developing a feature, or when fixing a bug, `test_flows.py` should be extended to cover this feature/bug.
+
+For more information about the architecture of the tests, look at https://docs.google.com/presentation/d/1F8TLcvl_mHGKWm-gqeGGB0qblWLSgzG97RpX8C3SSYM
 
 ### test-on-\<target\>
 
