@@ -6,9 +6,9 @@ See [[prplMesh Architecture]]
 
 ## I want to port prplMesh to my own hardware. What should I take into account?
 
-A porting guide is being developed, and should be available soon. Once it is, we will link to it here.
+A porting guide is [available in the repository](https://github.com/prplfoundation/prplMesh/blob/master/PORTING.md).
 
-In the mean time, you can get support for your porting efforts on slack, on channel `#prplmesh-dev`.
+You can get support for your porting efforts on slack, on channel `#prplmesh-dev`.
 
 ## I want to get involved in your project! What should I do?
 
