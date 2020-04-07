@@ -5,29 +5,45 @@ This page gives a high-level overview of the prplMesh development status.
 ## Agile board
 A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/projects/1) is kept on an agile board.
 
-Individual contributors:
-[Adam](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aadam1985d)
-[Alex](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Akantera800)
-[Anton](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aabelog)
-[Arnout](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aarnout)
+### Team Anakin
+
+[**Tomer**](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Atomereli)
 [Coral](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Acoralmalachi)
+[Gal](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Agalvien)
+[Lior](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Alioramram)
+
+### Team Obi-Wan
+
+[**Arnout**](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aarnout)
+[Ran](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aranregev)
+[Anton](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aabelog)
+[Vlad](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3AVladyslavTupikin)
+[Ivan](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amutespirit)
+[Oleksii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aoponomar)
+
+### Team Rebel Alliance
+
+[**Raphaël**](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Armelotte)
+[Mario](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amariomaz)
+[Vitalii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Avitalii-komisarenko)
+[Mila](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amila-sh)
+
+### Team Palpatine
+
+[**Alex**](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Akantera800)
+[Moran](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amorantr)
+[Adam](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aadam1985d)
+[Itay](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aitayx)
+
+### Individual contributors
+
 [Denis](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Adob71)
 [Eduardo](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aedjaguilar)
 [Frederik](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Afvbogaert)
-[Gal](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Agalvien)
-[Itay](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aitayx)
 [Juan](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ajuanschroeder)
-[Lior](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Alioramram)
-[Mario](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amariomaz)
-[Mila](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amila-sh)
-[Moran](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amorantr)
-[Ran](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aranregev)
-[Raphaël](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Armelotte)
-[Tomer](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Atomereli)
 [Yuriy](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ayuriymasechko)
-[Vitalii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Avitalii-komisarenko)
-[Vlad](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3AVladyslavTupikin)
 [_unassigned_](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=no%3Aassignee)
+
 
 ## Scrum planning meeting
 
