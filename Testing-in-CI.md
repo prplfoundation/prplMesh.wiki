@@ -55,33 +55,66 @@ After building, run `build/install/bin/tests/tlvf_test`.
 
 ### certification tests
 
-To run the certification tests, you have to provide the tests you want to run through the TESTS_TO_RUN variable.
+If you're working on a pull request that you know potentially affects some certification tests, mention them in the last commit message of the last pull request.
+This will cause the test to be run every time your development branch is updated (as long as the commit mentioning the test is still the last one).
+The syntax for that is: the name of the test, followed by a colon, then the name of the target device to test on.
 
-Go to Gitlab to [create a new pipeline](https://gitlab.com/prpl-foundation/prplMesh/pipelines/new).
+For example, to run the test 4.2.1 on the Netgear RAX40, add this somewhere in your last commit message:
+```
+MAP-4.2.1:netgear-rax40
+```
 
-From there, you can specify the TESTS_TO_RUN variable:
-![Run a new pipeline with variables on Gitlab](https://raw.githubusercontent.com/wiki/prplfoundation/prplMesh/images/gitlab_pipeline_variables.png)
+Because we currently have a limitation on the number of jobs we can have in CI, there is only a subset of the certification tests available.
+The following tests are currently enabled:
+```
+MAP-5.3.1:dummy
+MAP-5.4.1_ETH_FH24G:dummy
+MAP-5.4.1_ETH_FH5GL:dummy
+MAP-5.4.1_ETH_FH5GH:dummy
+MAP-5.4.2_ETH_FH24G:dummy
+MAP-5.4.2_ETH_FH5GL:dummy
+MAP-5.4.2_ETH_FH5GH:dummy
+MAP-5.4.3_ETH_FH24G:dummy
+MAP-5.4.3_ETH_FH5GL:dummy
+MAP-5.4.3_ETH_FH5GH:dummy
+MAP-5.5.1:dummy
+MAP-5.6.1:dummy
+MAP-5.6.2_ETH_FH24G:dummy
+MAP-5.6.2_ETH_FH5GL:dummy
+MAP-5.6.2_ETH_FH5GH:dummy
+MAP-5.7.1:dummy
+MAP-5.8.1_ETH_FH24G:dummy
+MAP-5.8.2_ETH_FH24G:dummy
+MAP-5.8.2_ETH_FH5GL:dummy
+MAP-5.8.2_ETH_FH5GH:dummy
+MAP-5.8.3_ETH_FH5GL:dummy
+MAP-5.10.1:dummy
+MAP-5.10.2:dummy
+MAP-4.2.1:netgear-rax40
+MAP-4.2.3_ETH_FH24G:netgear-rax40
+MAP-4.4.2_ETH_FH24G:netgear-rax40
+MAP-4.5.2_ETH_FH5GL:netgear-rax40
+MAP-4.6.1_ETH:netgear-rax40
+MAP-4.6.2_ETH_FH24G:netgear-rax40
+MAP-4.7.3_ETH:netgear-rax40
+MAP-4.7.4_ETH_FH24G:netgear-rax40
+MAP-4.7.5_ETH_FH24G:netgear-rax40
+MAP-4.7.6_ETH_FH24G:netgear-rax40
+MAP-4.7.7_ETH_FH24G:netgear-rax40
+MAP-4.7.9_ETH:netgear-rax40
+MAP-4.8.1_ETH_FH24G:netgear-rax40
+MAP-4.8.2_ETH_FH24G:netgear-rax40
+MAP-4.8.3_ETH_FH5GL:netgear-rax40
+MAP-4.8.5_ETH_FH24G:netgear-rax40
+MAP-4.10.3_ETH_FH24G:netgear-rax40
+MAP-4.10.4_ETH_FH24G:netgear-rax40
+MAP-4.11.1_ETH:netgear-rax40
+```
 
-Then click on "Run pipeline".
+If the test you need is not in this list, feel free to add it yourself (see the `ci/certification` folder) or to request it to be added. 
 
-- `TESTS_TO_RUN`
-
-  As its name suggests, this variable specifies which tests to run.
-
-  It can either be a list of space-separated test names, or a path (relative to the top-level directory) containing a list of newline-separated test names.
-
-  For example if you want to run all the controller/agent tests, you can set `TESTS_TO_RUN` to `tests/certification/all_controller_tests.txt`, which contains a list with all the controller tests.
-
-  A complete list with all the test names is also available here: https://github.com/prplfoundation/prplMesh/wiki/List-of-certification-tests .
-
-- `DEVICE_UNDER_TEST`
-
-  By default, the tests are run using the dummy BWL on a Linux x86_64 device.
-  If you want to run the tests on another device, you have to specify it using an additional variable: `DEVICE_UNDER_TEST`.
-
-  The currently supported values for `DEVICE_UNDER_TEST` are:
-  - `prplmesh` (prplMesh with dummy BWL)
-  - `netgear-rax40` (prplmesh with DWPAL BWL on rax40)
+Tests can also be manually triggered for any branch from the [Pipelines page](https://gitlab.com/prpl-foundation/prplMesh/pipelines).
+However, tests triggered this way do not affect the result of a pipeline, so they cannot be used to block a pull request until the tests pass.
 
 ## Running tests in CI
 
