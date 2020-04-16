@@ -2,6 +2,7 @@
 
 The results of test runs on the certification testbed (both passing and failing) are uploaded to https://ftp.essensium.com/owncloud/index.php/s/ketl3eFhIgwcweZ
 
+An overview of the test results is also available through the following link: https://docs.google.com/spreadsheets/d/1NtSMcRHDHsdjtqxIsVrJLSFzxUQ1c2dTJbrC6xGV0Wo .
 
 ## Directory structure
 
