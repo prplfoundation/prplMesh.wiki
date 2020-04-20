@@ -8,7 +8,9 @@ The following types of tests are currently run in CI:
 - `clang-format` (although it's done in the build stage), to make sure that the formatting of the C/C++ files is correct.
 - `cppcheck`, also done in the build stage, checks the code for any C/C++ related issue.
 - `tlvf_test`, tlvf-related tests.
-- certification tests.
+- `run-certification-tests` this jobs run the certification certification tests nightly.
+  All the controller tests are run for both the dummy BWL and the rax40.
+  For the agent tests, only the ones listed under `tests/certification/passing_agent_tests.txt` are run nightly, so every newly passing test has to be added to that file.
 
  If you want to make a pull request, you have to make sure all CI tests pass.
 
@@ -64,54 +66,8 @@ For example, to run the test 4.2.1 on the Netgear RAX40, add this somewhere in y
 MAP-4.2.1:netgear-rax40
 ```
 
-Because we currently have a limitation on the number of jobs we can have in CI, there is only a subset of the certification tests available.
-The following tests are currently enabled:
-```
-MAP-5.3.1:dummy
-MAP-5.4.1_ETH_FH24G:dummy
-MAP-5.4.1_ETH_FH5GL:dummy
-MAP-5.4.1_ETH_FH5GH:dummy
-MAP-5.4.2_ETH_FH24G:dummy
-MAP-5.4.2_ETH_FH5GL:dummy
-MAP-5.4.2_ETH_FH5GH:dummy
-MAP-5.4.3_ETH_FH24G:dummy
-MAP-5.4.3_ETH_FH5GL:dummy
-MAP-5.4.3_ETH_FH5GH:dummy
-MAP-5.5.1:dummy
-MAP-5.6.1:dummy
-MAP-5.6.2_ETH_FH24G:dummy
-MAP-5.6.2_ETH_FH5GL:dummy
-MAP-5.6.2_ETH_FH5GH:dummy
-MAP-5.7.1:dummy
-MAP-5.8.1_ETH_FH24G:dummy
-MAP-5.8.2_ETH_FH24G:dummy
-MAP-5.8.2_ETH_FH5GL:dummy
-MAP-5.8.2_ETH_FH5GH:dummy
-MAP-5.8.3_ETH_FH5GL:dummy
-MAP-5.10.1:dummy
-MAP-5.10.2:dummy
-MAP-4.2.1:netgear-rax40
-MAP-4.2.3_ETH_FH24G:netgear-rax40
-MAP-4.4.2_ETH_FH24G:netgear-rax40
-MAP-4.5.2_ETH_FH5GL:netgear-rax40
-MAP-4.6.1_ETH:netgear-rax40
-MAP-4.6.2_ETH_FH24G:netgear-rax40
-MAP-4.7.3_ETH:netgear-rax40
-MAP-4.7.4_ETH_FH24G:netgear-rax40
-MAP-4.7.5_ETH_FH24G:netgear-rax40
-MAP-4.7.6_ETH_FH24G:netgear-rax40
-MAP-4.7.7_ETH_FH24G:netgear-rax40
-MAP-4.7.9_ETH:netgear-rax40
-MAP-4.8.1_ETH_FH24G:netgear-rax40
-MAP-4.8.2_ETH_FH24G:netgear-rax40
-MAP-4.8.3_ETH_FH5GL:netgear-rax40
-MAP-4.8.5_ETH_FH24G:netgear-rax40
-MAP-4.10.3_ETH_FH24G:netgear-rax40
-MAP-4.10.4_ETH_FH24G:netgear-rax40
-MAP-4.11.1_ETH:netgear-rax40
-```
+See also the `ci/certification` folder if you want to know which platforms/tests are available.
 
-If the test you need is not in this list, feel free to add it yourself (see the `ci/certification` folder) or to request it to be added. 
 
 Tests can also be manually triggered for any branch from the [Pipelines page](https://gitlab.com/prpl-foundation/prplMesh/pipelines).
 However, tests triggered this way do not affect the result of a pipeline, so they cannot be used to block a pull request until the tests pass.
