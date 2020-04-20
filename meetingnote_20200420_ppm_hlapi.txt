@@ -1,0 +1,81 @@
+
+Management:
+-----------
+
+Who will define the APIs?
+- OB-MAP: topology
+- prplMesh: MultiAP especially controller mgmt
+
+What is the role of the HL API group?
+
+
+We should not be blocked by OB-MAP, but we WILL keep synchronizing with them
+This might be the best way to get feedback
+One API to rule them all, and with MultiAP bind them (nice one Wouter)
+
+OB-MAP group is focusing on defining the data model
+    We need a close feedback loop: 
+        * OB-MAP informs prplmesh
+        * prplmesh experience feeds back to OB-MAP
+
+How do we organize the work between the different groups?
+
+First step is to define the data model
+    There is nothing for the controller yet (?)
+    At least for management
+
+OB-MAP/BBF defines the structure
+ppM identifies what needs to be supported/managed
+    OB-MAP defines how to do it
+
+Requirements document?
+    -> spreadsheet with requirements with voting by members 
+    OR
+    start with a basic API, initial version, then solicit feedback and improve it over time
+
+Iterative process,but start with thorough use cases and "high level requirements"
+
+Things need to converge, and so we need to end up in the same place
+
+2 step process
+
+Short term:
+- OB-MAP will work on use cases & data model structuring
+- ppM will define initial draft
+- will discuss both in follow-up meetings
+
+OB-MAP follow up by Ken
+ppM follow-up by Frederik
+
+Meeting in about ~3 weeks to discuss use cases and initial draft, and see how to align them
+
+Recurring meeting:
+    - Feedback from OB-MAP to prplMesh API
+    - Feedback from prplMesh on OB-MAP APIs
+    - Align on a common data model
+
+Wouter to arrange the next calls
+
+ppM participants to sign participation agreement
+
+
+
+Technical:
+----------
+
+A mix of function calls and objects
+
+TR-069 data models with getters and setters
+
+
+
+State and atomicity:
+- we want to be able to get everything in one get request, so that we don't get inconsistent data
+- We need to be able to subscribe to all changes (and get events)
+
+
+Issues:
+- rdkb doesn't have function calls -- need some sort of emulation
+- Information from APs can arrive in a different order
+    Disassociation and association events when moving between APs for instance
+

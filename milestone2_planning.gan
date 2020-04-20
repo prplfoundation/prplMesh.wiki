@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2020-04-20" view-index="0" gantt-divider-location="291" resource-divider-location="300" version="2.8.10" locale="en_GB">
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2020-04-20" view-index="1" gantt-divider-location="291" resource-divider-location="300" version="2.8.10" locale="en_GB">
     <description/>
     <view zooming-state="default:2" id="gantt-chart">
         <field id="tpd3" name="Name" width="162" order="0"/>
@@ -52,7 +52,7 @@
         <task id="14" name="prplWrt upgrade to UGW 8.4.1" color="#8cb6ce" meeting="false" start="2020-04-20" duration="5" complete="0" thirdDate="2020-04-20" thirdDate-constraint="0" expand="true">
             <depend id="0" type="2" difference="0" hardness="Strong"/>
         </task>
-        <task id="25" name="Add bAP support to prplmesh" color="#8cb6ce" meeting="false" start="2020-04-20" duration="1" complete="0" thirdDate="2020-04-20" thirdDate-constraint="0" expand="true"/>
+        <task id="25" name="Add bAP support to prplmesh" color="#8cb6ce" meeting="false" start="2020-04-20" duration="2" complete="0" thirdDate="2020-04-20" thirdDate-constraint="0" expand="true"/>
         <task id="29" name="redo tests with wireless backhaul" color="#8cb6ce" meeting="false" start="2020-05-13" duration="8" complete="0" thirdDate="2020-04-20" thirdDate-constraint="0" expand="true"/>
         <task id="32" name="link metric collection for wifi links" color="#8cb6ce" meeting="false" start="2020-05-13" duration="3" complete="0" thirdDate="2020-04-20" thirdDate-constraint="0" expand="true"/>
         <task id="38" name="remove prplmesh reads from wireless UCI config" color="#8cb6ce" meeting="false" start="2020-04-20" duration="5" complete="0" thirdDate="2020-04-20" thirdDate-constraint="0" expand="true"/>
