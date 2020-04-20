@@ -55,8 +55,11 @@ The meeting uses [Zoom](https://zoom.us/), in the zoom room with zoom ID 552-074
 Last scrum meeting: 2020-04-06 14:30 UTC 
 **[Click here for the presentation](https://docs.google.com/presentation/d/11ST21Sjk7K5QdIcIRSfDb0KTSmMerhenbvc3UwZLthA/edit?usp=sharing)**
 
-Next scrum meeting: 2020-04-20 14:30 UTC
+Next scrum meeting: 2020-04-22 13:00 UTC
 
+## Planning estimates
+
+[Milestone 2 gantt chart](milestone2_planning.gan)
 
 # Details
 ## Table of Contents
