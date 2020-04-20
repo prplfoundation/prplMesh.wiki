@@ -9,7 +9,7 @@ The following types of tests are currently run in CI:
 - `cppcheck`, also done in the build stage, checks the code for any C/C++ related issue.
 - `tlvf_test`, tlvf-related tests.
 - `run-certification-tests` this jobs run the certification certification tests nightly.
-  All the controller tests are run for both the dummy BWL and the rax40.
+  All the controller tests are run for both the dummy BWL and the rax40 (see `tests/certification/all_controller_tests.txt`).
   For the agent tests, only the ones listed under `tests/certification/passing_agent_tests.txt` are run nightly, so every newly passing test has to be added to that file.
 
  If you want to make a pull request, you have to make sure all CI tests pass.
