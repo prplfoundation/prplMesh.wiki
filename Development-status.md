@@ -18,8 +18,6 @@ A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/proj
 [Ran](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aranregev)
 [Anton](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aabelog)
 [Vlad](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3AVladyslavTupikin)
-[Ivan](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amutespirit)
-[Oleksii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aoponomar)
 
 ### Team Rebel Alliance
 
@@ -42,6 +40,8 @@ A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/proj
 [Frederik](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Afvbogaert)
 [Juan](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ajuanschroeder)
 [Yuriy](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ayuriymasechko)
+[Ivan](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amutespirit)
+[Oleksii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aoponomar)
 [_unassigned_](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=no%3Aassignee)
 
 
