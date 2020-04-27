@@ -12,7 +12,7 @@ On the jobs page, you can use the "browse" button on the left to browse the arti
 
 You can build an ipk locally using for example the following command (replace netgear-rax40 by the target you want to build for) :
 ```
-tools/docker/builder/openwrt/build.sh -v -d netgear-rax40
+tools/docker/builder/openwrt/build.sh -d netgear-rax40
 ```
 
 This example will generate a "prplmesh*.ipk" file in the `./build/netgear-rax40` directory.
