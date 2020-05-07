@@ -41,5 +41,7 @@ NOTE: DO NOT UPDATE THIS PAGE MANUALLY! Your changes would be overwritten.
 
 [meetingnote_20200507_unittests.md](meetingnote_20200507_unittests)
 
+[meetingnote_20200507_controller](meetingnote_20200507_controller)
+
 [meetingnote_dataelements](meetingnote_dataelements)
 
