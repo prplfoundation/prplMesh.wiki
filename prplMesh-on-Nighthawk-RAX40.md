@@ -29,7 +29,7 @@ export PRPLMESH_PLATFORM_TYPE=ugw
 export PRPLMESH_PLATFORM_BASE_DIR=</path/to/prplwrt>
 export STAGING_DIR=${PRPLMESH_PLATFORM_BASE_DIR}/staging_dir/target-mips_24kc+nomips16_musl
 export PRPLMESH_PLATFORM_BUILD_NAME=target-mips_24kc+nomips16_musl
-export PRPLMESH_PLATFORM_TOOLCHAIN=toolchain-mips_24kc+nomips16_gcc-7.4.0_musl
+export PRPLMESH_PLATFORM_TOOLCHAIN=toolchain-mips_24kc+nomips16_gcc-8.3.0_musl
 export PRPLMESH_PLATFORM_TOOLCHAIN_PREFIX=mips-openwrt-linux-musl-
 export CMAKE_TOOLCHAIN_FILE=</path/to/prplMesh>/tools/cmake/toolchain/openwrt.cmake
 ```
