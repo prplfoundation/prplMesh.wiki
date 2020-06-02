@@ -8,8 +8,6 @@ A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/proj
 ### Team Anakin
 
 [**Tomer**](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Atomereli)
-[Coral](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Acoralmalachi)
-[Gal](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Agalvien)
 [Lior](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Alioramram)
 
 ### Team Obi-Wan
@@ -36,9 +34,7 @@ A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/proj
 ### Individual contributors
 
 [Denis](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Adob71)
-[Eduardo](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aedjaguilar)
 [Frederik](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Afvbogaert)
-[Juan](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ajuanschroeder)
 [Yuriy](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Ayuriymasechko)
 [Ivan](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amutespirit)
 [Oleksii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aoponomar)
@@ -52,13 +48,13 @@ They are normally scheduled on a Monday, at 14:30 UTC (EU winter time) or 13:30 
 This time was chosen so that people on both sides of the Atlantic can join.
 The meeting uses [Zoom](https://zoom.us/), in the zoom room with zoom ID 552-074-716
 
-Last-1 scrum meeting: 2020-05-04 13:30 UTC 
-**[Click here for the presentation](https://docs.google.com/presentation/d/1U4A7h4pVkBIAK1zDs1PgzClXmYwfXDzSu2fxA3-1gJI/edit?usp=sharing)**
-
-Last scrum meeting: 2020-05-18 13:30 UTC
+Last-1 scrum meeting: 2020-05-18 13:30 UTC 
 **[Click here for the presentation](https://docs.google.com/presentation/d/1rXBDMmN37331u1-1Pkk9HiY-wVGv_27Xis8EjM3xAv8/edit?usp=sharing)**
 
-Next scrum meeting: 2020-06-01 13:30 UTC
+Last scrum meeting: 2020-06-02 13:30 UTC
+**[Click here for the presentation](https://docs.google.com/presentation/d/1PuDB7SwdruCPZRWtCLaIBS2sZqi9juRoQpysBbkPus8/edit?usp=sharing)**
+
+Next scrum meeting: 2020-06-15 13:30 UTC
 
 ## Planning estimates
 
