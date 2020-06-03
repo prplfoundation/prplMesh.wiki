@@ -96,16 +96,12 @@ Notes:
 - you can replace "master" with the branch or tag you want to run for (commit hashes are not supported).
 - `15674807` is prplMesh's project ID on Gitlab.com. 
 
-You can also specify variables.
-The following example will additionally run the `MAP-4.4.1_ETH` certification test with the device `netgear-rax40` as the device under test: 
-```
-curl --request POST --form token="$GITLAB_TRIGGER_TOKEN" --form ref="master" --form "variables[DEVICE_UNDER_TEST]=netgear-rax40" --form "variables[TESTS_TO_RUN]=MAP-4.4.1_ETH" "https://gitlab.com/api/v4/projects/15674807/trigger/pipeline"
-``` 
+You can also specify variables using `--form "variables[MY_VARIABLE]=MY_VALUE"`.
 
 The curl command will return some information about the new pipeline.
 If you have `jq` installed, you can for example trigger a new pipeline and open the corresponding pipeline page with a single command:
 ```
-curl --request POST --form token="$GITLAB_TRIGGER_TOKEN" --form ref="dev/slave-reset-broadcom-controller" --form "variables[DEVICE_UNDER_TEST]=netgear-rax40" --form "variables[TESTS_TO_RUN]=MAP-4.4.1_ETH" "https://gitlab.com/api/v4/projects/15674807/trigger/pipeline" | jq .web_url | xargs -r xdg-open
+curl --request POST --form token="$GITLAB_TRIGGER_TOKEN" --form ref="dev/slave-reset-broadcom-controller" "https://gitlab.com/api/v4/projects/15674807/trigger/pipeline" | jq .web_url | xargs -r xdg-open
 ```
 
 ## How to get the results of a pipeline
