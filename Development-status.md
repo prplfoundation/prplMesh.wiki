@@ -21,6 +21,7 @@ A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/proj
 
 [**Raphaël**](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Armelotte)
 [Mario](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amariomaz)
+[Pablo](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aodkq)
 [Vitalii](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Avitalii-komisarenko)
 [Mila](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Amila-sh)
 
