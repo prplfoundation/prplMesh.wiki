@@ -24,7 +24,7 @@ On subsequent builds, Docker will use its cache and the build will be much faste
 
 ## Deploying an ipk
 
-The is a script in `tools/` that allows you to:
+The `tools/deploy_ipk.sh` is a script in `tools/` that allows you to:
 - copy the ipk to the target
 - remove any existing prplMesh version
 - install the new one
