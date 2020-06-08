@@ -5,6 +5,7 @@ In particular, this glossary is adapted from the Wi-Fi Easymesh certification te
 
 <dl>
 <dt>CAPI</dt><dd>Wi-Fi Test Suite Control API</dd>
+<dt>UCC</dt><dd>Wi-Fi Test Suite Unified CAPI Console</dd>
 <dt>DUT</dt><dd>device under test</dd>
 <dt>MCUT</dt><dd>Multi-AP Controller Under Test (**Controller**)</dd>
 <dt>MAUT</dt><dd>Multi-AP Agent Under Test (**Agent**)</dd>
