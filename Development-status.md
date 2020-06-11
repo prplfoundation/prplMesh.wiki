@@ -16,6 +16,7 @@ A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/proj
 [Ran](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aranregev)
 [Anton](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aabelog)
 [Vlad](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3AVladyslavTupikin)
+[Sinan](https://github.com/prplfoundation/prplMesh/projects/1?card_filter_query=assignee%3Aaciliketcap)
 
 ### Team Rebel Alliance
 
