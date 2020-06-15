@@ -48,15 +48,15 @@ A [shorter-term sprint planning](https://github.com/prplfoundation/prplMesh/proj
 Scrum meetings occur every 2 weeks and mark the start and end of a sprint.
 They are normally scheduled on a Monday, at 14:30 UTC (EU winter time) or 13:30 UTC (EU summer time). 
 This time was chosen so that people on both sides of the Atlantic can join.
-The meeting uses [Zoom](https://zoom.us/), in the zoom room with zoom ID 552-074-716
+The meeting uses [Zoom](https://zoom.us/), in the zoom room with zoom ID 552-074-716. Contact Frederik Van Bogaert or Arnout Vandecappelle for the password.
 
-Last-1 scrum meeting: 2020-05-18 13:30 UTC 
-**[Click here for the presentation](https://docs.google.com/presentation/d/1rXBDMmN37331u1-1Pkk9HiY-wVGv_27Xis8EjM3xAv8/edit?usp=sharing)**
-
-Last scrum meeting: 2020-06-02 13:30 UTC
+Last-1 scrum meeting: 2020-06-02 13:30 UTC 
 **[Click here for the presentation](https://docs.google.com/presentation/d/1PuDB7SwdruCPZRWtCLaIBS2sZqi9juRoQpysBbkPus8/edit?usp=sharing)**
 
-Next scrum meeting: 2020-06-15 13:30 UTC
+Last scrum meeting: 2020-06-15 13:30 UTC
+**[Click here for the presentation](https://docs.google.com/presentation/d/1E8eTOLU5uNsRlBSKOnawVeUsK6bzG_mQns23Oykopmc/edit?usp=sharing)**
+
+Next scrum meeting: 2020-06-29 13:30 UTC
 
 ## Planning estimates
 
