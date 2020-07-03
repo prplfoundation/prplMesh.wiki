@@ -19,6 +19,7 @@ cd prplwrt
 OPENWRT_DIR=$(pwd) # we will need it later
 ```
 
+**Warning** The 2019-2020 version of Turris Omnia, with the silver rather than black casing, requires a few changes to openwrt. See  https://github.com/openwrt/openwrt/pull/2693
 
 # Update and install the `packages` feed
 
