@@ -53,10 +53,4 @@ hostapd_cli -iwlan0.0 wps_pbc
 
 **Expected result**
 
-WPS onboarding will be triggered by the backhaul manager. Once connected, it will put the wlan1 interface in the bridge, then move the MASTER_DISCOVERY state, and finally, autoconfiguration will complete successfully.
-
-**Known issues**
-
-WPS onboarding fails to succeed if the wlan1 interface is in the bridge during the connection attempt
-Sometimes WPS onboarding completes but then the supplicant loses connection and goes back to scanning. If at this point the interface is put in the bridge already - the test will fail.
-The workaround is to wait 10 seconds after getting the connected event in the backhaul manager, then proceed to the next phase only if it is still connected
+WPS onboarding will be triggered by the backhaul manager. Once connected, the supplicant will put the wlan1 interface in the bridge, then move the MASTER_DISCOVERY state, and finally, autoconfiguration will complete successfully.
