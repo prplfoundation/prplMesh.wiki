@@ -11,9 +11,20 @@ The AxePoint has B0/A1 chip which doesn't have this issue.
 
 ---
 
-# Set up configuration
+# Setup configuration
+Build an image with latest prplwrt firmware:
+```
+# build using prplmesh dev/prplmesh-wps-backhaul-sta-onboarding branch
+./tools/docker/builder/openwrt/build.sh -v -d intel_mips
+# OR 
+# build native using https://git.prpl.dev/prplmesh/prplwrt.git
+git clone https://git.prpl.dev/prplmesh/prplwrt.git
+cd prplwrt
+./scripts/gen_config.py intel_mips prpl debug
+make -j24
+```
 **AXE_GW**
-1. Flash the image
+1. Flash prplwrt firmware (bin/targets/intel_mips/xrx500/AX6000_2000_ETH_11AXUCI-squashfs-fullimage.img)
 1. Deploy prplmesh from the [dev/prplmesh-wps-backhaul-sta-onboarding](https://github.com/prplfoundation/prplMesh/tree/dev/prplmesh-wps-backhaul-sta-onboarding) branch
 1. Configure one fronthaul VAP and one backhaul VAP using beerocks_cli:
 // Change the MAC address to the wlan0 MAC address in the AXE_GW
@@ -23,7 +34,7 @@ bml_set_wifi_credentials  AC:9A:96:FB:36:D0 Multi-AP-bAP maprocks1 24g backhaul
 bml_update_wifi_credentials  AC:9A:96:FB:36:D0
 ```
 **AXE_REP**
-1. Flash the image
+1. Flash prplwrt firmware (bin/targets/intel_mips/xrx500/AX6000_2000_ETH_11AXUCI-squashfs-fullimage.img)
 1. Deploy prplmesh from the dev/prplmesh-wps-backhaul-sta-onboarding branch
 
 # Test instructions
