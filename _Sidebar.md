@@ -30,6 +30,8 @@
 
 [Setting up a new Gitlab Runner](https://github.com/prplfoundation/prplMesh/wiki/Setting-up-a-Gitlab-runner)
 
+[Wireless Backhaul POC](https://github.com/prplfoundation/prplMesh/wiki/Wireless-Backhaul-POC)
+
 ## Documentation
 [[prplMesh Architecture]]
 
