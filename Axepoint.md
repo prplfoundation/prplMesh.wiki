@@ -10,3 +10,7 @@ For an A1 chip, the output should contain '0x910':
 ```
 HW ID         : 0x1a30,0x910,0x0,0x0
 ```
+
+# Building and running
+
+See [building and running for the rax40](https://github.com/prplfoundation/prplMesh/wiki/prplMesh-on-Nighthawk-RAX40) .
