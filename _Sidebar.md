@@ -16,7 +16,7 @@
 
 [prplMesh on the RAX40 (Nighthawk)](https://github.com/prplfoundation/prplMesh/wiki/prplMesh-on-Nighthawk-RAX40)
 
-[prplMesh on the Axepoint (Nighthawk)](https://github.com/prplfoundation/prplMesh/wiki/Axepoint)
+[prplMesh on the Axepoint](https://github.com/prplfoundation/prplMesh/wiki/Axepoint)
 
 [prplMesh on the Gl.Inet B1300](https://github.com/prplfoundation/prplMesh/wiki/prplMesh-on-Gl.Inet-B1300)
 
